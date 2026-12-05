@@ -16,3 +16,5 @@ The full CAD archive and reference images are not yet imported; recorded checks 
 - [Form reconciliation experiment](r06-form/README.md) and [recorded checks](r06-form/checks.json): revised r04 fascia and diagonal grille, not integrated r05 surfaces/caddy.
 
 - [Form & Function revision B](r06B-form/README.md): 45-degree fascia section, transition and release shields, cross-revision STEP regression of both universal-caddy layouts. Exact text source is archived; binary input and output archives remain separate.
+
+- [r07 — Transformation](r07-transformation/README.md): integrated four forward-sliding surfaces, nominal full-length panel corridors in a 2×2 colony, standard caddy motion regression and conservative universal-caddy added-volume regression. [Exact archive and reconstruction](r07-transformation/artifacts/README.md). Front retainers, physical validation and timing remain open.

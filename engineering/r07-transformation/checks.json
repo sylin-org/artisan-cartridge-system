@@ -1,0 +1,254 @@
+{
+  "scope": "r07 candidate four forward sliding panels, exact r06B inputs; no axial latch hardware, material/thermal or physical qualification",
+  "valid": {
+    "port_insert_PROXY": true,
+    "led_3_PROXY": true,
+    "power_button_PROXY": true,
+    "caddy": true,
+    "board_envelope_PROXY": true,
+    "top_skin": true,
+    "fascia_slider": true,
+    "fascia": true,
+    "status_spine": true,
+    "rear_plate_PROXY": true,
+    "bottom_skin": true,
+    "cradle": true,
+    "caddy_release": true,
+    "led_1_PROXY": true,
+    "led_0_PROXY": true,
+    "led_2_PROXY": true,
+    "right_skin": true,
+    "left_skin": true
+  },
+  "solid_counts": {
+    "port_insert_PROXY": 1,
+    "led_3_PROXY": 1,
+    "power_button_PROXY": 1,
+    "caddy": 1,
+    "board_envelope_PROXY": 1,
+    "top_skin": 1,
+    "fascia_slider": 1,
+    "fascia": 1,
+    "status_spine": 1,
+    "rear_plate_PROXY": 1,
+    "bottom_skin": 1,
+    "cradle": 1,
+    "caddy_release": 1,
+    "led_1_PROXY": 1,
+    "led_0_PROXY": 1,
+    "led_2_PROXY": 1,
+    "right_skin": 1,
+    "left_skin": 1
+  },
+  "locked_overlaps": {},
+  "front_sweeps": {
+    "top_skin": {},
+    "bottom_skin": {},
+    "right_skin": {},
+    "left_skin": {}
+  },
+  "fascia_motion": [
+    {
+      "mm": 0,
+      "hits": {}
+    },
+    {
+      "mm": 1,
+      "hits": {}
+    },
+    {
+      "mm": 5,
+      "hits": {}
+    },
+    {
+      "mm": 12,
+      "hits": {}
+    },
+    {
+      "mm": 35,
+      "hits": {}
+    },
+    {
+      "mm": 55,
+      "hits": {}
+    },
+    {
+      "mm": 75,
+      "hits": {}
+    }
+  ],
+  "caddy_motion": [
+    {
+      "mm": 0,
+      "hits": {}
+    },
+    {
+      "mm": 1,
+      "hits": {}
+    },
+    {
+      "mm": 5,
+      "hits": {}
+    },
+    {
+      "mm": 15,
+      "hits": {}
+    },
+    {
+      "mm": 40,
+      "hits": {}
+    },
+    {
+      "mm": 100,
+      "hits": {}
+    },
+    {
+      "mm": 180,
+      "hits": {}
+    },
+    {
+      "mm": 240,
+      "hits": {}
+    }
+  ],
+  "caddy_press": [
+    {
+      "mm": 0,
+      "hits": {}
+    },
+    {
+      "mm": 1,
+      "hits": {}
+    },
+    {
+      "mm": 2,
+      "hits": {}
+    },
+    {
+      "mm": 3,
+      "hits": {}
+    },
+    {
+      "mm": 4,
+      "hits": {}
+    },
+    {
+      "mm": 5,
+      "hits": {}
+    }
+  ],
+  "external_key_corridors": {
+    "v0_-1": {},
+    "v0_1": {},
+    "v1_-1": {},
+    "v1_1": {},
+    "h0_-1": {},
+    "h0_1": {},
+    "h1_-1": {},
+    "h1_1": {}
+  },
+  "skin_section_capture": {
+    "top_skin": {
+      "up": 5.225432,
+      "down": 4.931965,
+      "left": 2.967414,
+      "right": 2.967414
+    },
+    "bottom_skin": {
+      "up": 4.931965,
+      "down": 5.225432,
+      "left": 2.967414,
+      "right": 2.967414
+    },
+    "right_skin": {
+      "up": 4.666658,
+      "down": 4.666658,
+      "left": 19.937695,
+      "right": 1.703633
+    },
+    "left_skin": {
+      "up": 4.666658,
+      "down": 4.666658,
+      "left": 1.703633,
+      "right": 19.937695
+    }
+  },
+  "skin_rear_stop_probe": {
+    "top_skin": {
+      "top_skin|cradle": 911.0
+    },
+    "bottom_skin": {
+      "bottom_skin|cradle": 963.36
+    },
+    "right_skin": {
+      "right_skin|cradle": 101.88
+    },
+    "left_skin": {
+      "left_skin|cradle": 101.88
+    }
+  },
+  "fascia_actuation": [
+    {
+      "mm": 0,
+      "hits": {}
+    },
+    {
+      "mm": 1,
+      "hits": {}
+    },
+    {
+      "mm": 2,
+      "hits": {}
+    },
+    {
+      "mm": 3,
+      "hits": {}
+    },
+    {
+      "mm": 4,
+      "hits": {}
+    },
+    {
+      "mm": 5,
+      "hits": {}
+    }
+  ],
+  "locked_fascia_probe": [
+    {
+      "mm": 0.5,
+      "hits": {
+        "fascia_slider|cradle": 0.96
+      }
+    },
+    {
+      "mm": 1,
+      "hits": {
+        "fascia_slider|cradle": 3.36
+      }
+    },
+    {
+      "mm": 2,
+      "hits": {
+        "fascia_slider|cradle": 8.16
+      }
+    }
+  ],
+  "grid_skin_sweeps": {
+    "0,0:top_skin": {},
+    "0,1:top_skin": {},
+    "1,0:top_skin": {},
+    "1,1:top_skin": {},
+    "0,0:bottom_skin": {},
+    "0,1:bottom_skin": {},
+    "1,0:bottom_skin": {},
+    "1,1:bottom_skin": {},
+    "0,0:right_skin": {},
+    "0,1:right_skin": {},
+    "1,0:right_skin": {},
+    "1,1:right_skin": {},
+    "0,0:left_skin": {},
+    "0,1:left_skin": {},
+    "1,0:left_skin": {},
+    "1,1:left_skin": {}
+  }
+}

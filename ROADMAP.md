@@ -52,3 +52,12 @@ Do not order a complete glossy shell before physical fit, retention, ventilation
 - [ ] Resolve visible transition gaps, refine release and I/O detailing and achieve aesthetic acceptance.
 - [ ] Integrate all four independent cosmetic surfaces and validate extraction corridors.
 - [ ] Import exact binary dependencies and generated CAD/render assets.
+
+## Integrated transformation candidate (r07)
+- [x] Integrate four longitudinal skin guides with revised fascia and cradle; resolve bottom and right exits.
+- [x] Record four own-node sweeps and sixteen neighbor/key sweeps, plus fascia, caddy and docking regressions.
+- [x] Resolve initial universal tray anchor interference; verify conservative added volumes against r06B samples.
+- [x] Preserve exact r07 engineering archive, sources, checks and render gallery in Git.
+- [ ] Engineer front axial skin retainers, captive spring mechanisms and tool-free release ergonomics.
+- [ ] Review proposed forward-facing lower spine power control and final cosmetic coverage.
+- [ ] Verify real cabling, actual board fit, material strength, cooling, FDM tolerances and physical transformation time.
