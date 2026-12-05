@@ -79,3 +79,11 @@ Do not order a complete glossy shell before physical fit, retention, ventilation
 - [ ] Regress external interlock clearances, rail insertion, axial locks and supported disassembly.
 - [ ] Physically validate strength, joint slip, creep and fatigue before declaring a load rating.
 - [ ] Decide whether ADR 0016 supersedes or complements ADRs 0003/0005; maintain greenfield specifications after decision.
+
+## Repeatable external module interface
+- [x] Record common joining ribbon and outward-facing rail propagation on decorative modules (ADR 0017).
+- [ ] Model mating and pass-through overlay coupons using a single candidate ribbon profile.
+- [ ] Evaluate interface datum and grid pitch with bare, single-overlay and double-overlay assemblies.
+- [ ] Verify corner ligament, insertion and axial retention in 2x2 arrangements.
+- [ ] Compare nonstructural trim with structural bypass versus load-rated pass-through panels.
+- [ ] Validate safe removal sequence and material/load limits using inert physical coupons.

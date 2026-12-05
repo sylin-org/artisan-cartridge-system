@@ -14,3 +14,6 @@ Reference: [creator's exact sketch](../../reference/ideation/structural-panel-jo
 
 ## Scope
 This investigation does not change the current public normative specifications. Historical r07/r08 tests remain applicable only to the tested geometry. No numerical strength claims are derived from the sketch.
+
+## Repeatable exterior interface experiment (ADR 0017)
+Extend the candidate coupon series to use one double-hook ribbon cross-section for the structural exterior and decorative pass-through modules. Include bare-to-bare, shell-to-overlay, shell-overlay-node and shell-overlay-overlay-shell sections. Compare fixed pitch versus offset/thickness classes, groove spacing, corner interference, ribbon access, structural bearing surfaces and separate load paths. Test removal from unloaded assemblies first; do not assert safe loaded-panel removal. Preserve the original structural plate proposal and previous retained-cradle baseline for comparison.

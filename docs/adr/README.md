@@ -20,3 +20,4 @@ Public specifications describe current design in present tense. ADRs record cont
 | [0014](0014-front-extraction-surface-integration.md) | Front-extraction surface integration | Proposed |
 | [0015](0015-central-panel-retainer-pilot.md) | Central under-panel retainer pilot | Proposed |
 | [0016](0016-structural-sliding-panel-enclosure.md) | Structural sliding-panel enclosure | Proposed |
+| [0017](0017-repeatable-external-module-interface.md) | Repeatable external module interface | Proposed |
