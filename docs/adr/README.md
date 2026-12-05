@@ -24,3 +24,4 @@ Public specifications describe current design in present tense. ADRs record cont
 | [0018](0018-direct-slide-decorative-plates.md) | Direct-slide decorative plates with replicated docking rails | Accepted design intent |
 | [0019](0019-structural-bearing-and-stack-registration.md) | Direct structural bearing and stack registration | Accepted design intent |
 | [0020](0020-illuminated-joining-ribbons.md) | Optional illuminated joining ribbons | Proposed |
+| [0021](0021-addressable-telemetry-lighting.md) | Optional addressable telemetry lighting | Proposed |

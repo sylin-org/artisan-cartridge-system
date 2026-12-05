@@ -94,3 +94,9 @@ Do not order a complete glossy shell before physical fit, retention, ventilation
 - [ ] Verify seating, two-axis restraint, decorative seam clearance and ribbon engagement in bare and decorated vertical pairs.
 - [ ] Compare wall thickness, bearing area, pocket roots and print tolerances; calculate declared stack load cases and eccentricity.
 - [ ] Test inert coupons and stacked assemblies for compression, shear, uplift, racking, elevated-temperature creep and cycle life before rating.
+
+## Optional ACS Signal telemetry lighting (ADR 0021)
+- [x] Record ESP32-controlled addressable lighting concept and read-only telemetry boundary.
+- [ ] Design removable optical carrier independent of qualified mechanical ribbon and bearing surfaces.
+- [ ] Define versioned telemetry and segment mapping; implement simulator and optional Moss adapter against verified interfaces.
+- [ ] Select components and validate protected low-voltage power, brightness/current limits, stale behavior, thermal performance and safe service.
