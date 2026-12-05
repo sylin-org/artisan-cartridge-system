@@ -14,3 +14,6 @@ Retain 55 mm, choose a taller base, or introduce interoperable height multiples.
 
 ## Evidence and validation
 [Survey and sources](../../research/hardware/mini-pc-envelope/README.md). External case dimensions are proxy evidence only; actual donor measurements, thermal testing and structural CAD checks are required before dimensional freeze. No new CAD or physical tests in this decision.
+
+## Development direction
+[ADR 0023](0023-preferred-70mm-reference-envelope.md) selects 70 mm as the preferred next CAD target, not a frozen standard. The donor measurements and clearance studies remain necessary.

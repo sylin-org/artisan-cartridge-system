@@ -106,3 +106,5 @@ Do not order a complete glossy shell before physical fit, retention, ventilation
 - [ ] Measure extracted PCB/cooling assemblies; record mounting, ports, fan inlet/exhaust and OEM enclosure thermal dependencies.
 - [ ] Compare 55/65/70 mm core heights and dimensional pitch before freezing H1; retain approved visual identity and direct structural bearing.
 - [ ] Validate actual donor fit and thermal behavior, including intact-device universal caddy and multi-board layouts.
+- [x] Select 70 mm as preferred external core height for the next structural prototype (ADR 0023); dimensional freeze remains pending.
+- [ ] Regenerate structural joinery, registration, decorative direct-slide profiles, caddy and fascia at the preferred height; compare against the HB-F1XD-inspired design contract. Do not stretch the previous CAD indiscriminately.
