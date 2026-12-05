@@ -1,5 +1,17 @@
 # Form & Function revision B
 
-![Actual CAD render, 320px preview](hero-preview.webp)
+CAD-derived VTK render gallery, not concept art. WebP presentation copies of the six views.
 
-This is a reduced-resolution preview of the CAD-derived VTK render, not concept art. The full-resolution six-view gallery and exact binary CAD dependencies are in the revision B engineering package in the originating conversation; those binaries are not yet in this repository. See [source and regression evidence](../../../engineering/r06B-form/README.md).
+![front.webp](front.webp)
+
+![hero.webp](hero.webp)
+
+![service.webp](service.webp)
+
+![side.webp](side.webp)
+
+![stack.webp](stack.webp)
+
+![top.webp](top.webp)
+
+[Source and regression evidence](../../../engineering/r06B-form/README.md). Exact CAD dependencies and full PNGs remain in the revision archive.
