@@ -24,7 +24,7 @@ D1 is standard depth; D1.5 and D2 are candidate intermediate and double-depth cl
 | K-F1-D1 / K-F1-D2 | Matched four-surface kits |
 | T-F1-D1-5070 | Wyse 5070 caddy with rear I/O panel |
 | T-F1-D2-2x5070 | Candidate dual-5070 caddy, in depth |
-| T-FH2-D1-2x5070 | Candidate H2 dual-caddy assembly, in height |
+| T-FH2-D1-2x5070 | Candidate H2 configuration using two compatible T-F1-D1-5070 caddies, not a distinct mandatory tray design |
 | T-F1-D1-UNI | Universal mounting tray, no model-specific backplate |
 | J-CORE-01 | Candidate common joinery kit |
 
@@ -34,6 +34,11 @@ D1 may be omitted in short surface identifiers only. Trays and kits use explicit
 A starter kit contains fascia, four matched surfaces, structural cradle, compatible joinery, caddy and any required rear closure. Electronics and PSU are separate unless listed. A cosmetic kit contains a fascia and four surfaces; the cradle and caddy are reused.
 
 A D2 build uses the same F1 fascia, D2 surfaces, frame/rails and caddy. Multiple boards are permitted in principle, not guaranteed to fit. Validate cooling, independent power, retention, network, I/O routing and extraction.
+
+## Repeated internal caddy levels
+For the structural-panel enclosure candidate, caddy runner geometry and lateral spacing are common for a given width/depth class. H2 supports two H1 caddy positions: lower guide datum and a second matched side-plate guide pair one nominal 40 mm pitch higher. Individual H1 caddies are reusable unchanged at either level, subject to dimensional and payload validation. The upper guide is near the side-plate midpoint; exact placement includes the lower guide offset. A tall single-caddy configuration requires suitable clearance or removable/recessed intermediate guides. No mandatory full-width dividing shelf.
+
+Each occupied level has independent retention and an appropriate rear I/O closure; unused openings require suitable blanking. The structural rear perimeter, bearing lands and docking system remain independent of caddy loads and electrical connections. Mixed payloads require independent fit, safe rear extraction, cable and thermal validation. No hot swap or verified dual-5070 fit is claimed.
 
 ## Universal mounting tray
 T-F1-D1-UNI is a generic printable bed with standard captive runners and caddy latch engagement, without a bespoke rear I/O plate. It accepts unsupported boards, SBCs such as Raspberry Pi, or intact small devices within the validated envelope.

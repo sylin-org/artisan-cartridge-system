@@ -20,3 +20,6 @@ Single 70 mm base; 40 mm modular pitch with 80 mm double height (preferred); lar
 
 ## Validation and consequences
 A 35.6 mm intact device leaves just 4.4 mm in a nominal 40 mm envelope before structure, supports, connector clearance and airflow. Two intact devices leave 8.8 mm in 80 mm before those allowances. Neither implies compatibility. Measure actual PCB/cooling assemblies, bottom and top wall thickness, caddy/rail stack-up, underside clearance, fan inlet/exhaust and cable bend envelopes. Test tall single-caddy and dual-caddy H2 configurations with independent rear extraction and positive retention. Evaluate grid alignment, loads, creep, tolerances, airflow and safe service. No CAD, fit or physical tests are claimed by this ADR.
+
+## Internal rail clarification
+[ADR 0025](0025-repeatable-internal-caddy-levels.md) defines the intended reuse of the exact same H1 caddy at each level, using side-plate mid-level guides at the common height pitch. Integral and removable/recessed implementations remain candidates.

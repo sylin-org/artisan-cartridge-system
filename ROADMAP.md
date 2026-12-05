@@ -116,3 +116,9 @@ Do not order a complete glossy shell before physical fit, retention, ventilation
 - [ ] Model H2 tall single-caddy and two-caddy variants with removable intermediate runners, independent rear release and I/O, power and airflow paths.
 - [ ] Regress H1/H2 mixed-height docking, registration and outward decorative rail replication.
 - [ ] Develop H1 and H2 reference fascias and validate physical fit, printability, structural loads and cooling before freezing dimensions.
+
+## Reusable internal levels (ADR 0025)
+- [x] Define identical H1 caddies at lower and mid-height H2 side-plate guides; nominal rail datum separation 40 mm.
+- [ ] Compare integral mid-level profiles with recessed or removable guides for tall hardware.
+- [ ] Model the exact same caddy solid at both H2 levels, independent rear closures, latches and empty-slot blanking.
+- [ ] Test each extraction path with the other caddy seated; check rail ligaments, payload sag, cable paths and two-level cooling.

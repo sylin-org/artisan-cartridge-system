@@ -28,3 +28,4 @@ Public specifications describe current design in present tense. ADRs record cont
 | [0022](0022-base-height-envelope-study.md) | Reevaluate base cartridge height against modern mini-PCs | Proposed |
 | [0023](0023-preferred-70mm-reference-envelope.md) | Prefer a 70 mm reference cartridge height | Superseded by 0024 |
 | [0024](0024-modular-40mm-height-pitch.md) | Modular 40 mm height pitch and multi-caddy cartridges | Accepted development direction |
+| [0025](0025-repeatable-internal-caddy-levels.md) | Repeatable internal caddy levels | Accepted design intent |
