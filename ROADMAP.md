@@ -100,3 +100,9 @@ Do not order a complete glossy shell before physical fit, retention, ventilation
 - [ ] Design removable optical carrier independent of qualified mechanical ribbon and bearing surfaces.
 - [ ] Define versioned telemetry and segment mapping; implement simulator and optional Moss adapter against verified interfaces.
 - [ ] Select components and validate protected low-voltage power, brightness/current limits, stale behavior, thermal performance and safe service.
+
+## Modern donor hardware envelope study (ADR 0022)
+- [x] Sample 16 mini-PC external envelopes and preserve sources.
+- [ ] Measure extracted PCB/cooling assemblies; record mounting, ports, fan inlet/exhaust and OEM enclosure thermal dependencies.
+- [ ] Compare 55/65/70 mm core heights and dimensional pitch before freezing H1; retain approved visual identity and direct structural bearing.
+- [ ] Validate actual donor fit and thermal behavior, including intact-device universal caddy and multi-board layouts.

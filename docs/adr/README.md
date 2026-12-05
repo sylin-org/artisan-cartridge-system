@@ -25,3 +25,4 @@ Public specifications describe current design in present tense. ADRs record cont
 | [0019](0019-structural-bearing-and-stack-registration.md) | Direct structural bearing and stack registration | Accepted design intent |
 | [0020](0020-illuminated-joining-ribbons.md) | Optional illuminated joining ribbons | Proposed |
 | [0021](0021-addressable-telemetry-lighting.md) | Optional addressable telemetry lighting | Proposed |
+| [0022](0022-base-height-envelope-study.md) | Reevaluate base cartridge height against modern mini-PCs | Proposed |
