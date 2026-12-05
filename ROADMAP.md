@@ -61,3 +61,12 @@ Do not order a complete glossy shell before physical fit, retention, ventilation
 - [ ] Engineer front axial skin retainers, captive spring mechanisms and tool-free release ergonomics.
 - [ ] Review proposed forward-facing lower spine power control and final cosmetic coverage.
 - [ ] Verify real cabling, actual board fit, material strength, cooling, FDM tolerances and physical transformation time.
+
+## Top-panel retention pilot (r08)
+- [x] Compare edge and under-panel spring-return catches; record geometry and rejected attempts.
+- [x] Regress central catch motion, local tolerance, fascia/caddy paths and docking corridors; reimport STEP and check both universal caddy layouts against added solids.
+- [x] Archive all retained generated r08 artifacts and CAD renders in Git.
+- [ ] Engineer captive slider guide/cap, fixed replaceable spring anchor, positive travel stops and insertion/removal access; rerun negative captivity probes.
+- [ ] Validate spring force, notch/crossbar strength, FDM fit and wear using inert coupons before printing full chassis.
+- [ ] Adapt to bottom and both side panels, then integrate fascia/caddy spring-return and docking-strip retention.
+- [ ] Validate actual hardware, thermal behavior, safe service and five-minute transformation physically.

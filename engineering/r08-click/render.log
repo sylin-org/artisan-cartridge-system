@@ -1,0 +1,5 @@
+2026-12-05 14:48:48.712 (   0.495s) [    7F457375F780]vtkXOpenGLRenderWindow.:1460  WARN| bad X server connection. DISPLAY=:0
+central_locked
+central_released
+central_withdrawn
+edge_candidate

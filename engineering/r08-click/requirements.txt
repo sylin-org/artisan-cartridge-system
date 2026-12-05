@@ -1,0 +1,5 @@
+cadquery
+shapely
+vtk
+numpy
+Pillow

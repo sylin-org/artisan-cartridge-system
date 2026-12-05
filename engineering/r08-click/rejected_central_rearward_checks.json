@@ -1,0 +1,362 @@
+{
+  "scope": "central top-panel catch alternative; actual r07 exports; frame loses material; not a complete retained cassette or four-surface implementation",
+  "parameters_mm": {
+    "travel": 1.8,
+    "spring_length": 28.0,
+    "spring_thickness": 0.4,
+    "spring_width": 5.0,
+    "preload": 0.6,
+    "nominal_vertical_release_margin": 0.8
+  },
+  "valid": {
+    "frame": true,
+    "panel": true,
+    "bolt": true,
+    "spring": true,
+    "anchor": true
+  },
+  "locked_overlaps": {
+    "bolt": {},
+    "spring": {
+      "fascia": 2.15475
+    },
+    "anchor": {},
+    "frame_panel_mm3": 0
+  },
+  "motion": [
+    {
+      "press_mm": 0.0,
+      "bolt_hits": {},
+      "spring_hits": {},
+      "spring_bolt_overlap_mm3": 0
+    },
+    {
+      "press_mm": 0.1,
+      "bolt_hits": {},
+      "spring_hits": {},
+      "spring_bolt_overlap_mm3": 0
+    },
+    {
+      "press_mm": 0.2,
+      "bolt_hits": {},
+      "spring_hits": {},
+      "spring_bolt_overlap_mm3": 0
+    },
+    {
+      "press_mm": 0.3,
+      "bolt_hits": {},
+      "spring_hits": {},
+      "spring_bolt_overlap_mm3": 0
+    },
+    {
+      "press_mm": 0.4,
+      "bolt_hits": {},
+      "spring_hits": {},
+      "spring_bolt_overlap_mm3": 0
+    },
+    {
+      "press_mm": 0.5,
+      "bolt_hits": {},
+      "spring_hits": {},
+      "spring_bolt_overlap_mm3": 0
+    },
+    {
+      "press_mm": 0.6,
+      "bolt_hits": {},
+      "spring_hits": {},
+      "spring_bolt_overlap_mm3": 0
+    },
+    {
+      "press_mm": 0.7,
+      "bolt_hits": {},
+      "spring_hits": {},
+      "spring_bolt_overlap_mm3": 0
+    },
+    {
+      "press_mm": 0.8,
+      "bolt_hits": {},
+      "spring_hits": {},
+      "spring_bolt_overlap_mm3": 0
+    },
+    {
+      "press_mm": 0.9,
+      "bolt_hits": {},
+      "spring_hits": {},
+      "spring_bolt_overlap_mm3": 0
+    },
+    {
+      "press_mm": 1.0,
+      "bolt_hits": {},
+      "spring_hits": {},
+      "spring_bolt_overlap_mm3": 0
+    },
+    {
+      "press_mm": 1.1,
+      "bolt_hits": {},
+      "spring_hits": {},
+      "spring_bolt_overlap_mm3": 0
+    },
+    {
+      "press_mm": 1.2,
+      "bolt_hits": {},
+      "spring_hits": {},
+      "spring_bolt_overlap_mm3": 0
+    },
+    {
+      "press_mm": 1.3,
+      "bolt_hits": {},
+      "spring_hits": {},
+      "spring_bolt_overlap_mm3": 0
+    },
+    {
+      "press_mm": 1.4,
+      "bolt_hits": {},
+      "spring_hits": {},
+      "spring_bolt_overlap_mm3": 0
+    },
+    {
+      "press_mm": 1.5,
+      "bolt_hits": {},
+      "spring_hits": {},
+      "spring_bolt_overlap_mm3": 0
+    },
+    {
+      "press_mm": 1.6,
+      "bolt_hits": {},
+      "spring_hits": {},
+      "spring_bolt_overlap_mm3": 0
+    },
+    {
+      "press_mm": 1.7,
+      "bolt_hits": {},
+      "spring_hits": {},
+      "spring_bolt_overlap_mm3": 0
+    },
+    {
+      "press_mm": 1.8,
+      "bolt_hits": {},
+      "spring_hits": {},
+      "spring_bolt_overlap_mm3": 0
+    }
+  ],
+  "locked_pull": [
+    {
+      "pull_mm": 0.1,
+      "overlap_mm3": 0
+    },
+    {
+      "pull_mm": 0.3,
+      "overlap_mm3": 0
+    },
+    {
+      "pull_mm": 0.5,
+      "overlap_mm3": 0.9
+    },
+    {
+      "pull_mm": 1,
+      "overlap_mm3": 3.9
+    },
+    {
+      "pull_mm": 2,
+      "overlap_mm3": 9.9
+    }
+  ],
+  "ramp": [
+    {
+      "leading_edge_y_mm": 3.5,
+      "minimum_press_mm": 0.0
+    },
+    {
+      "leading_edge_y_mm": 4,
+      "minimum_press_mm": 0.0
+    },
+    {
+      "leading_edge_y_mm": 4.5,
+      "minimum_press_mm": 0.0
+    },
+    {
+      "leading_edge_y_mm": 5,
+      "minimum_press_mm": 0.1261
+    },
+    {
+      "leading_edge_y_mm": 5.5,
+      "minimum_press_mm": 0.4896
+    },
+    {
+      "leading_edge_y_mm": 6,
+      "minimum_press_mm": 0.8534
+    },
+    {
+      "leading_edge_y_mm": 6.5,
+      "minimum_press_mm": 1.0002
+    },
+    {
+      "leading_edge_y_mm": 7,
+      "minimum_press_mm": 1.0002
+    },
+    {
+      "leading_edge_y_mm": 8,
+      "minimum_press_mm": 1.0002
+    },
+    {
+      "leading_edge_y_mm": 9,
+      "minimum_press_mm": 1.0002
+    },
+    {
+      "leading_edge_y_mm": 10,
+      "minimum_press_mm": 1.0002
+    },
+    {
+      "leading_edge_y_mm": 12,
+      "minimum_press_mm": 1.0002
+    },
+    {
+      "leading_edge_y_mm": 217,
+      "minimum_press_mm": 1.0002
+    },
+    {
+      "leading_edge_y_mm": 218,
+      "minimum_press_mm": 0.0
+    }
+  ],
+  "released_sweep": {},
+  "fascia_samples": [
+    {
+      "pull_mm": 0,
+      "hits": {
+        "fascia|spring": 2.15475
+      }
+    },
+    {
+      "pull_mm": 1,
+      "hits": {
+        "fascia|spring": 2.15475
+      }
+    },
+    {
+      "pull_mm": 5,
+      "hits": {
+        "fascia|spring": 0.43095
+      }
+    },
+    {
+      "pull_mm": 12,
+      "hits": {}
+    },
+    {
+      "pull_mm": 35,
+      "hits": {}
+    },
+    {
+      "pull_mm": 55,
+      "hits": {}
+    },
+    {
+      "pull_mm": 75,
+      "hits": {}
+    }
+  ],
+  "caddy_samples": [
+    {
+      "pull_mm": 0,
+      "hits": {}
+    },
+    {
+      "pull_mm": 1,
+      "hits": {}
+    },
+    {
+      "pull_mm": 5,
+      "hits": {}
+    },
+    {
+      "pull_mm": 15,
+      "hits": {}
+    },
+    {
+      "pull_mm": 40,
+      "hits": {}
+    },
+    {
+      "pull_mm": 100,
+      "hits": {}
+    },
+    {
+      "pull_mm": 180,
+      "hits": {}
+    },
+    {
+      "pull_mm": 240,
+      "hits": {}
+    }
+  ],
+  "dock_corridors": {
+    "v0_-1": {},
+    "v0_1": {},
+    "v1_-1": {},
+    "v1_1": {},
+    "h0_-1": {},
+    "h0_1": {},
+    "h1_-1": {},
+    "h1_1": {}
+  },
+  "tolerance_probes": [
+    {
+      "panel_z_error_mm": -0.4,
+      "released_hook_overlap_mm3": 0,
+      "seated_hook_overlap_mm3": 0,
+      "locked_pull_1mm_overlap_mm3": 5.46
+    },
+    {
+      "panel_z_error_mm": -0.2,
+      "released_hook_overlap_mm3": 0,
+      "seated_hook_overlap_mm3": 0,
+      "locked_pull_1mm_overlap_mm3": 4.68
+    },
+    {
+      "panel_z_error_mm": 0,
+      "released_hook_overlap_mm3": 0,
+      "seated_hook_overlap_mm3": 0,
+      "locked_pull_1mm_overlap_mm3": 3.9
+    },
+    {
+      "panel_z_error_mm": 0.2,
+      "released_hook_overlap_mm3": 0,
+      "seated_hook_overlap_mm3": 0,
+      "locked_pull_1mm_overlap_mm3": 3.12
+    },
+    {
+      "panel_z_error_mm": 0.4,
+      "released_hook_overlap_mm3": 0,
+      "seated_hook_overlap_mm3": 0,
+      "locked_pull_1mm_overlap_mm3": 2.34
+    }
+  ],
+  "pocket_to_external_pocket_mm": 26.36001,
+  "frame_removed_mm3": 644.7211,
+  "panel_removed_mm3": 55.44,
+  "spring_estimates": [
+    {
+      "thickness_mm": 0.3,
+      "k_N_per_mm": 0.2967,
+      "locked_force_N": 0.178,
+      "release_force_N": 0.7121,
+      "root_stress_MPa": 265.87
+    },
+    {
+      "thickness_mm": 0.4,
+      "k_N_per_mm": 0.7034,
+      "locked_force_N": 0.422,
+      "release_force_N": 1.688,
+      "root_stress_MPa": 354.49
+    },
+    {
+      "thickness_mm": 0.5,
+      "k_N_per_mm": 1.3737,
+      "locked_force_N": 0.8242,
+      "release_force_N": 3.297,
+      "root_stress_MPa": 443.11
+    }
+  ],
+  "spring_caveats": "Ideal elastic cantilever, E=193 GPa assumed; not a material approval, no friction, preload tolerance, fatigue, formed end stress or physical validation. Spring tip contact is modeled, anchor is a proxy; assembly and positive slider retention unresolved."
+}

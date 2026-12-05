@@ -1,0 +1,148 @@
+{
+  "scope": "independent STEP re-import and added-volume regression; does not qualify complete caddy/cabling or load",
+  "valid": {
+    "skin_coupon": true,
+    "cradle_pilot": true,
+    "spring_released_PROXY": true,
+    "top_skin_pilot": true,
+    "frame_coupon": true,
+    "bolt": true,
+    "anchor_PROXY": true,
+    "spring_locked_PROXY": true
+  },
+  "frame_added_volume_mm3": 0.0,
+  "skin_added_volume_mm3": 0.0,
+  "locked_pull_1mm_overlap_mm3": 3.9,
+  "locked_pair_overlap": {
+    "panel|bolt": 0,
+    "frame|bolt": 0,
+    "frame|panel": 0,
+    "spring|bolt": 0
+  },
+  "released_panel_samples": [
+    {
+      "pull_mm": 0,
+      "hits": {}
+    },
+    {
+      "pull_mm": 1,
+      "hits": {}
+    },
+    {
+      "pull_mm": 5,
+      "hits": {}
+    },
+    {
+      "pull_mm": 15,
+      "hits": {}
+    },
+    {
+      "pull_mm": 40,
+      "hits": {}
+    },
+    {
+      "pull_mm": 100,
+      "hits": {}
+    },
+    {
+      "pull_mm": 180,
+      "hits": {}
+    },
+    {
+      "pull_mm": 223,
+      "hits": {}
+    }
+  ],
+  "universal": {
+    "mini_pc": [
+      {
+        "pull_mm": 0,
+        "hits": {}
+      },
+      {
+        "pull_mm": 5,
+        "hits": {}
+      },
+      {
+        "pull_mm": 20,
+        "hits": {}
+      },
+      {
+        "pull_mm": 50,
+        "hits": {}
+      },
+      {
+        "pull_mm": 100,
+        "hits": {}
+      },
+      {
+        "pull_mm": 150,
+        "hits": {}
+      },
+      {
+        "pull_mm": 200,
+        "hits": {}
+      },
+      {
+        "pull_mm": 225,
+        "hits": {}
+      }
+    ],
+    "sbc_carrier": [
+      {
+        "pull_mm": 0,
+        "hits": {}
+      },
+      {
+        "pull_mm": 5,
+        "hits": {}
+      },
+      {
+        "pull_mm": 20,
+        "hits": {}
+      },
+      {
+        "pull_mm": 50,
+        "hits": {}
+      },
+      {
+        "pull_mm": 100,
+        "hits": {}
+      },
+      {
+        "pull_mm": 150,
+        "hits": {}
+      },
+      {
+        "pull_mm": 200,
+        "hits": {}
+      },
+      {
+        "pull_mm": 225,
+        "hits": {}
+      }
+    ]
+  },
+  "captivity_probes": {
+    "forward_2mm": {
+      "frame_interference_mm3": 0,
+      "top_panel_interference_mm3": 1.8668182
+    },
+    "up_0.6mm": {
+      "frame_interference_mm3": 0,
+      "top_panel_interference_mm3": 15.82725
+    },
+    "down_2.5mm": {
+      "frame_interference_mm3": 0,
+      "top_panel_interference_mm3": 0
+    },
+    "side_1mm": {
+      "frame_interference_mm3": 18.0,
+      "top_panel_interference_mm3": 2.44125
+    },
+    "rear_1mm": {
+      "frame_interference_mm3": 9.30375,
+      "top_panel_interference_mm3": 3.9
+    }
+  }
+}

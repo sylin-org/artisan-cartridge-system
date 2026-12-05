@@ -1,0 +1,372 @@
+{
+  "scope": "r08-A top panel catch pilot on exact r07 exports; no other panel retainers or physical qualification",
+  "parameters_mm": {
+    "travel": 3.2,
+    "spring_length": 28.0,
+    "spring_thickness": 0.4,
+    "spring_width": 1.0,
+    "spring_preload": 0.5
+  },
+  "valid": {
+    "frame": true,
+    "panel": true,
+    "bolt": true,
+    "anchor": true,
+    "spring": true
+  },
+  "locked_overlaps": {
+    "frame|panel": 0,
+    "bolt|frame": 0,
+    "bolt|panel": 0,
+    "anchor|panel": 0.0,
+    "anchor|frame": 0,
+    "bolt|anchor": 0.0
+  },
+  "actuation": [
+    {
+      "dx": 0.0,
+      "hits": {}
+    },
+    {
+      "dx": 0.2,
+      "hits": {}
+    },
+    {
+      "dx": 0.4,
+      "hits": {}
+    },
+    {
+      "dx": 0.6,
+      "hits": {}
+    },
+    {
+      "dx": 0.8,
+      "hits": {}
+    },
+    {
+      "dx": 1.0,
+      "hits": {}
+    },
+    {
+      "dx": 1.2,
+      "hits": {}
+    },
+    {
+      "dx": 1.4,
+      "hits": {}
+    },
+    {
+      "dx": 1.6,
+      "hits": {}
+    },
+    {
+      "dx": 1.8,
+      "hits": {}
+    },
+    {
+      "dx": 2.0,
+      "hits": {}
+    },
+    {
+      "dx": 2.2,
+      "hits": {}
+    },
+    {
+      "dx": 2.4,
+      "hits": {}
+    },
+    {
+      "dx": 2.6,
+      "hits": {}
+    },
+    {
+      "dx": 2.8,
+      "hits": {}
+    },
+    {
+      "dx": 3.0,
+      "hits": {}
+    },
+    {
+      "dx": 3.2,
+      "hits": {}
+    }
+  ],
+  "withdrawal_locked": [
+    {
+      "pull_mm": 0.1,
+      "overlap_mm3": 0
+    },
+    {
+      "pull_mm": 0.3,
+      "overlap_mm3": 0
+    },
+    {
+      "pull_mm": 0.5,
+      "overlap_mm3": 0.3970658
+    },
+    {
+      "pull_mm": 1,
+      "overlap_mm3": 1.7206184
+    },
+    {
+      "pull_mm": 2,
+      "overlap_mm3": 4.3583487
+    }
+  ],
+  "released_sweep": {},
+  "insertion_ramp": [
+    {
+      "leading_edge_y_mm": 4.5,
+      "minimum_retraction_mm": 0.0
+    },
+    {
+      "leading_edge_y_mm": 5,
+      "minimum_retraction_mm": 0.0
+    },
+    {
+      "leading_edge_y_mm": 5.5,
+      "minimum_retraction_mm": 0.1961
+    },
+    {
+      "leading_edge_y_mm": 6,
+      "minimum_retraction_mm": 0.6961
+    },
+    {
+      "leading_edge_y_mm": 6.5,
+      "minimum_retraction_mm": 1.1961
+    },
+    {
+      "leading_edge_y_mm": 7,
+      "minimum_retraction_mm": 1.6961
+    },
+    {
+      "leading_edge_y_mm": 7.5,
+      "minimum_retraction_mm": 2.1961
+    },
+    {
+      "leading_edge_y_mm": 8,
+      "minimum_retraction_mm": 2.6961
+    },
+    {
+      "leading_edge_y_mm": 8.5,
+      "minimum_retraction_mm": 3.1
+    },
+    {
+      "leading_edge_y_mm": 9,
+      "minimum_retraction_mm": 3.1
+    },
+    {
+      "leading_edge_y_mm": 9.5,
+      "minimum_retraction_mm": 3.1
+    },
+    {
+      "leading_edge_y_mm": 10,
+      "minimum_retraction_mm": 3.1
+    },
+    {
+      "leading_edge_y_mm": 12,
+      "minimum_retraction_mm": 3.1
+    },
+    {
+      "leading_edge_y_mm": 218,
+      "minimum_retraction_mm": 0.0
+    }
+  ],
+  "spring_clearance": [
+    {
+      "dx": 0.0,
+      "hits": {
+        "frame": 2.078713
+      },
+      "tip_contact_mm3": 0.0
+    },
+    {
+      "dx": 0.2,
+      "hits": {
+        "frame": 1.7321874
+      },
+      "tip_contact_mm3": 0.0
+    },
+    {
+      "dx": 0.4,
+      "hits": {
+        "frame": 1.5142229
+      },
+      "tip_contact_mm3": 0.0
+    },
+    {
+      "dx": 0.6,
+      "hits": {
+        "frame": 1.3611915
+      },
+      "tip_contact_mm3": 0.0
+    },
+    {
+      "dx": 0.8,
+      "hits": {
+        "frame": 1.2461946
+      },
+      "tip_contact_mm3": 0.0
+    },
+    {
+      "dx": 1.0,
+      "hits": {
+        "frame": 1.1557315
+      },
+      "tip_contact_mm3": 0.0
+    },
+    {
+      "dx": 1.2,
+      "hits": {
+        "frame": 1.0822811
+      },
+      "tip_contact_mm3": 0.0
+    },
+    {
+      "dx": 1.4,
+      "hits": {
+        "frame": 1.0209188
+      },
+      "tip_contact_mm3": 0.0
+    },
+    {
+      "dx": 1.6,
+      "hits": {
+        "frame": 0.9688894
+      },
+      "tip_contact_mm3": 0.0
+    },
+    {
+      "dx": 1.8,
+      "hits": {
+        "frame": 0.9238762
+      },
+      "tip_contact_mm3": 0.0
+    },
+    {
+      "dx": 2.0,
+      "hits": {
+        "frame": 0.8844268
+      },
+      "tip_contact_mm3": 0.0
+    },
+    {
+      "dx": 2.2,
+      "hits": {
+        "frame": 0.8496599
+      },
+      "tip_contact_mm3": 0.0
+    },
+    {
+      "dx": 2.4,
+      "hits": {
+        "frame": 0.8186118
+      },
+      "tip_contact_mm3": 0.0
+    },
+    {
+      "dx": 2.6,
+      "hits": {
+        "frame": 0.7905627
+      },
+      "tip_contact_mm3": 0.0
+    },
+    {
+      "dx": 2.8,
+      "hits": {
+        "frame": 0.7651009
+      },
+      "tip_contact_mm3": 0.0
+    },
+    {
+      "dx": 3.0,
+      "hits": {
+        "frame": 0.7419909
+      },
+      "tip_contact_mm3": 0.0
+    },
+    {
+      "dx": 3.2,
+      "hits": {
+        "frame": 0.7208542
+      },
+      "tip_contact_mm3": 0.0
+    }
+  ],
+  "dock_corridors": {
+    "v0_-1": {},
+    "v0_1": {},
+    "v1_-1": {},
+    "v1_1": {},
+    "h0_-1": {},
+    "h0_1": {},
+    "h1_-1": {},
+    "h1_1": {}
+  },
+  "frame_removed_mm3": 320.0292,
+  "panel_removed_mm3": 21.1609,
+  "locked_other_hits": {
+    "bolt": {},
+    "anchor": {},
+    "spring": {}
+  },
+  "caddy_samples": [
+    {
+      "pull": 0,
+      "hits": {}
+    },
+    {
+      "pull": 1,
+      "hits": {}
+    },
+    {
+      "pull": 5,
+      "hits": {}
+    },
+    {
+      "pull": 15,
+      "hits": {}
+    },
+    {
+      "pull": 40,
+      "hits": {}
+    },
+    {
+      "pull": 100,
+      "hits": {}
+    },
+    {
+      "pull": 180,
+      "hits": {}
+    },
+    {
+      "pull": 240,
+      "hits": {}
+    }
+  ],
+  "spring_estimates": [
+    {
+      "thickness_mm": 0.3,
+      "k_N_per_mm": 0.0593,
+      "locked_force_N": 0.0297,
+      "release_force_N": 0.2196,
+      "root_stress_MPa": 409.88
+    },
+    {
+      "thickness_mm": 0.4,
+      "k_N_per_mm": 0.1407,
+      "locked_force_N": 0.0703,
+      "release_force_N": 0.5205,
+      "root_stress_MPa": 546.51
+    },
+    {
+      "thickness_mm": 0.5,
+      "k_N_per_mm": 0.2747,
+      "locked_force_N": 0.1374,
+      "release_force_N": 1.0166,
+      "root_stress_MPa": 683.13
+    }
+  ],
+  "spring_estimate_caveats": "Ideal cantilever, E=193 GPa assumed, tip deflection/length=0.132; no specific alloy/temper, fatigue, yield, friction or physical test. Low preload may not overcome friction."
+}

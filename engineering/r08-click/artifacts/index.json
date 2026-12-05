@@ -1,0 +1,68 @@
+{
+  "archive": "ACS_r08_click.zip",
+  "size": 4641732,
+  "sha256": "3ee16d7571cc71cd0f1a1a13af106bedb01070f61cc145ed6acdf6d9272fff87",
+  "parts": [
+    {
+      "path": "ACS_r08_click.zip.part00",
+      "bytes": 500000,
+      "sha256": "c499ef682f7add33d5e6ead32a0cc9ab7964e1a8a148155ab66a7211a6c34d4c",
+      "git_sha": "27c18a8a5d2ade8954ad87b28d49e06b6f33c1ec"
+    },
+    {
+      "path": "ACS_r08_click.zip.part01",
+      "bytes": 500000,
+      "sha256": "e2e326ff9a96c708229b24f69eb717cbf35818fb362c8da2a562e7acd1943204",
+      "git_sha": "eafeb7e8bc4b086103e1540b5249034a58d4bf29"
+    },
+    {
+      "path": "ACS_r08_click.zip.part02",
+      "bytes": 500000,
+      "sha256": "4b5b24ff05f7ce51fb9c211ce86465392c3548126b0ad802c31d3c8bb4025c2a",
+      "git_sha": "641910fdb80b392b00f13bd0013b58ae14acffd2"
+    },
+    {
+      "path": "ACS_r08_click.zip.part03",
+      "bytes": 500000,
+      "sha256": "129c3c40c56f1e857569db0ae682441cf6c764a2f8fdc13a95d82e7d412ceeac",
+      "git_sha": "1229cb87d8a920c2ee01d9a10ad018419c6422bb"
+    },
+    {
+      "path": "ACS_r08_click.zip.part04",
+      "bytes": 500000,
+      "sha256": "9b8fd7afb9c7e62e064cbc12a4c1ff7a2541f2e5e7f0f745829f9d41540b6468",
+      "git_sha": "7484739582ac60eabdbcb44f951c28f0b205f260"
+    },
+    {
+      "path": "ACS_r08_click.zip.part05",
+      "bytes": 500000,
+      "sha256": "c32071e49db3b294db236b5f22d2dcb874497be6ffb1293d1d37024e9dff7ac9",
+      "git_sha": "80f7ba5f64b44892e7b598913e3d77d85c23e7c0"
+    },
+    {
+      "path": "ACS_r08_click.zip.part06",
+      "bytes": 500000,
+      "sha256": "f38fd540d2bf52f059cd516c3d6211df029740b36740fef6d408d5dd6facdc68",
+      "git_sha": "a2aee65378791b1d551def409cafb36ebf939bac"
+    },
+    {
+      "path": "ACS_r08_click.zip.part07",
+      "bytes": 500000,
+      "sha256": "40ce8ea816ebb6fc15b0493ea8befcaeda3b3ec3f7c60ee05d5832ec8218d1f4",
+      "git_sha": "7efbebe6b1da3bcb6859c3b462d87344cc5bfbd5"
+    },
+    {
+      "path": "ACS_r08_click.zip.part08",
+      "bytes": 500000,
+      "sha256": "94faf035a4d3dada24b44d6fd3b8aa2d0a4700409b54e0b25974b25ce8e1603d",
+      "git_sha": "063ee0776e4b6883436f92474fdbad5b6988c560"
+    },
+    {
+      "path": "ACS_r08_click.zip.part09",
+      "bytes": 141732,
+      "sha256": "f2aeec72c9dca2d1008bbe48d03b6d71ee76e2d9d780b8f0d2884a5c1d2c98ee",
+      "git_sha": "909a2708e5a16d8245d31a54ea03557d7fdb642f"
+    }
+  ],
+  "files": 68
+}
