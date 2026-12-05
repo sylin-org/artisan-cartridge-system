@@ -17,6 +17,7 @@ Development candidate S01; no dimensional freeze or physical qualification. Hist
 - [ ] Model full shell, rear structural closure, front closure and independent tool-free rear caddy retention.
 - [ ] Reuse exact H1 caddy at two H2 levels; removable/recessed guides for tall donor.
 - [ ] Check full assembly, extraction, independent rear I/O and blanking, cabling, bare/decorated and mixed-height docking.
+- [ ] Model H1/H2 three-piece lozenge front with separate endcaps, restrained three-plane color cassette, recessed I/O, lateral power button and forward LEDs; check front/side orthographics, cassette removal, control access and structural closure against ADR 0028.
 - [ ] Refine H1/H2 industrial design alongside engineering; CAD-derived review, not ImageGen evidence.
 
 ## Gate D — Physical mechanical qualification

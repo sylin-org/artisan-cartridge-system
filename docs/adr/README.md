@@ -31,3 +31,4 @@ Public specifications describe current design in present tense. ADRs record cont
 | [0025](0025-repeatable-internal-caddy-levels.md) | Repeatable internal caddy levels | Accepted design intent |
 | [0026](0026-structural-reference-baseline.md) | Consolidate the next structural reference baseline | Proposed |
 | [0027](0027-asymmetric-structural-floor.md) | Square roof and forward-projecting structural floor | Accepted design intent |
+| [0028](0028-three-piece-lozenge-front.md) | Three-piece lozenge front assembly | Accepted design intent |

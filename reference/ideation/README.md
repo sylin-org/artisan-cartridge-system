@@ -17,3 +17,6 @@ AI-generated industrial-design explorations. These images are **not CAD-derived,
 Concept imagery may depict non-normative fasteners, latches, controls or panel removal directions. The bare-board strap illustration is not a mounting instruction: restraints must act on safe mounting zones or protective carriers, not delicate components. The normative interface and safety requirements live in the ACS specifications.
 
 All four images were generated in ChatGPT for the ACS design exploration, and are stored as full-resolution WebP copies.
+
+## Front assembly v1.1
+[Exploded lozenge front and endcap reference record](FRONT_ASSEMBLY_V11.md). Original images pending binary import.
