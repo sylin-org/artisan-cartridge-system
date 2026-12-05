@@ -1,0 +1,10 @@
+# Engineering evidence
+
+Revision-specific records are historical evidence, not normative specifications.
+
+- [r0.4 recorded checks](r04/checks.json)
+- [Historical project bible and geometry decisions](r04/HISTORICAL_PROJECT_BIBLE.md)
+- [Original build README](r04/ORIGINAL_README.md)
+- [Archive import instructions](r04/IMPORT.md)
+
+The full CAD archive and reference images are not yet imported; recorded checks cannot be reproduced from this repository alone. No physical qualification or manufacturing approval.

@@ -1,0 +1,16 @@
+# Architecture decision records
+
+Public specifications describe current design in present tense. ADRs record context, alternatives and consequences. Accepted means accepted design intent, not validated hardware. Preserve superseded decisions with replacement links; retain revision-specific evidence separately.
+
+| ADR | Decision | Status |
+|---|---|---|
+| [0001](0001-cartridge-form-factor.md) | Cartridge interfaces, not motherboard standard | Accepted |
+| [0002](0002-captive-joinery.md) | Common captive sliding-rail principle | Accepted |
+| [0003](0003-sequential-service.md) | Two-stage front service and F0 datum | Accepted |
+| [0004](0004-dimensional-classes.md) | Independent face and depth classes | Accepted |
+| [0005](0005-modular-surfaces.md) | Retained cradle and four independent skins | Accepted |
+| [0006](0006-transformation-kits.md) | Five-minute cosmetic transformation target | Accepted |
+| [0007](0007-printability.md) | Hobbyist printing as a first-class requirement | Accepted |
+| [0008](0008-dense-grid-keys.md) | Recessed grid locking strip candidate | Proposed |
+| [0009](0009-documentation-policy.md) | Greenfield public docs; ADRs for history | Accepted |
+| [0010](0010-universal-caddy.md) | Universal caddy for unsupported hardware | Accepted |

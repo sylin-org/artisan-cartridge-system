@@ -1,54 +1,32 @@
-# Project Zen Garden Case — project bible r0.2
+# Artisan Cartridge System — project bible
 
-## Purpose
-An open, repairable desktop computing construction system that gives discarded and contemporary small computers a common physical language. The enclosure should outlive the electronics. A machine should be equally appropriate under a stair or on a desk. Design for tactile delight, not artificial obsolescence.
+## Mission
+Make computing a tactile, creative, repairable hobby. Give discarded and modern small computers a shared physical language, equally at home under the stairs or on a desk. Owners can print compatible parts, buy finished kits, or design their own.
 
-## Agreed design direction
-- Sony HitBit/MSX-era Japanese consumer electronics, MiniDisc color and transparency, 1990s digital clock bevels; inspiration only, not Sony branding.
-- Rectangular agnostic cradle; independent replaceable front fascia with additional service volume, upper/lower horizontal bevels and right-side plan cutback. Recessed front connectivity, optional ESP32 display, interchangeable colors and finishes.
-- Separate status spine with status LEDs and side power button; front accessibility in dense rows remains unsolved. Optional native LED harness or fiber/light-pipe interface, no mandatory PCB modification.
-- Square recessed captive lift key releases fascia, revealing secondary pressure latch releasing motherboard tray. Design target: ordinary service without tools or screws; preserve OEM heatsink fasteners and safe mounting/grounding. Not hot-swappable.
-- Model-specific sled and rear I/O plate; universal cradle. Dell Wyse 5070 standard is the first reference (eight owned); other Dell/HP/Lenovo and modern mini PCs later. Exact PCB, mounting holes and port mapping not yet measured.
-- Independent double-hook locking strip slides rear-to-front into undercut rail grooves; raised lips capture it. Two parallel strips per seam. Geometry rather than friction carries loads; positive axial retention required. Top/bottom grooves support side-to-side docking. Nominal seams should look nearly continuous.
-- Compatible depth/width/height multiples; no requirement to fit every outlier in base size. Shared power base, network blade, GPU/PCIe expansion, storage and console modules are future experiments, not promised compatibility.
-- Independent external skin, structural frame, latch elements and electronics. Replace rather than discard. Decorative resin should not carry repeated flexing loads.
+ACS standardizes cartridge interfaces, not motherboards, operating systems, visual styles or computing roles. The enclosure should outlive its electronics.
 
-## Provisional r0.2 implementation
-Units mm; x width, y depth (front at y=0, fascia projects into negative y), z height. Core 220 x 220 x 55, fascia 35, seam 0.30. Original 5070 enclosure proxy 184 x 184 x 35.6 is deliberately conservative and is NOT its actual board. Tray is 200 wide x 206 deep x 3 thick plus a grip, no mounting features yet. Two edge beams with front/rear crossmembers, top and bottom skins, captive sled guides. Rail profiles adapted from r0.1; 0.25 mm inset key, 195 mm length, constant section. This CAD is a geometry demonstrator; screwless retention hardware and material choices are not yet implemented or validated. Some aesthetic details depart from the reference to make the extraction path possible.
+## Architecture
+- A retained structural cradle carries load paths, docking interfaces and internal caddy guides.
+- Independent sliding left, right, top and bottom surfaces enclose the cradle; cosmetic panels do not carry inter-node loads.
+- An interchangeable fascia defines the front interface independently of depth and can provide connectivity, displays or controls.
+- A hardware-specific sliding caddy holds electronics and a rear I/O panel. It may carry multiple boards when validated.
+- A generic universal caddy provides an entry point for unsupported hardware, including single-board computers, using configurable restraints and optional compliant positioning pads without a bespoke rear I/O plate.
+- A persistent status spine and power control remain independent of the cosmetic theme.
+- Common captive undercut rail principles guide caddy, fascia and external locking strips. Positive latches retain components along their sliding axes.
+- Neighboring cradles connect with independent rear-inserted locking strips. Vertical and horizontal assemblies are intended use cases.
+- Compatible dimensional classes enable larger enclosures, networking blades and expansion cartridges. Future electrical and power interfaces are separate specifications.
 
-## Validation sequence and known failures
-1. Initial fixed angled spine blocked both fascia and front tray extraction. Narrowed the fixed spine outside the tray sweep; put the wider diagonal relief on the detachable fascia.
-2. Adding crossmembers blocked the lower horizontal key insertion. Recut the continuous channels after adding those members.
-3. A projecting power button consumed the nominal side gap. Recessed it into spine.
-4. Current results: sampled rigid interference checks clear for single pair rail insertion, fascia removal and gross tray/proxy extraction. See checks.json. Not continuous swept-volume proof, no cables, no real PCB.
-5. 2x2 grids fail: each tested inner key overlaps neighboring frame by 18.49 mm² in section. Next investigate recessed external key channel with matching hook geometry; do not declare 2D arrays supported.
-6. Side power button accessibility in flush rows, and top key access under another node, remain blockers. Explore a front-open finger recess/low-travel captive release and a forward-facing actuation surface without abandoning the visual signature. Avoid changing the entire silhouette.
-7. Side and top vents are obstructed in dense configurations. Dedicated front-to-rear intake/exhaust, fan curve and heat-load design are still required. Original Dell PSU initially; shared power and eGPU deferred.
+## Service and customization
+Ordinary enclosure service is tool-free. Release the fascia, slide it forward, then operate the exposed caddy latch. The latch retracts below the travel plane. Mechanical loads must not be transferred through fragile PCB components or connectors. Retain necessary OEM cooling and grounding hardware.
 
-## Next engineering gate
-- Measure actual PCB outline, maximum component height both sides, mounting-hole XY and keep-outs, front and rear port bounding boxes, native switch/LED attachment, heatsink position, original air path; photo both sides with scale.
-- Produce r0.3 rail coupons with rounded roots, lead-ins, rear captive detent; test clearance variants, repeated cycling and pull/shear with controlled fixture. Establish working loads and safety factors before handling assembled stacks.
-- Develop functional lift-key and hidden tray latch with coupons; verify engagement, release while stacked, accidental release resistance, polymer fatigue and creep. PCB retention must load only approved mounting locations.
-- Design front/rear ducting and I/O interface with measured cable bend radius and connector access; validate bare node and enclosed stack temperatures under sustained workloads.
-- Once interface checks and physical fit pass, refine the fascia surface, vents, materials, badge and color palette using actual solid geometry. Then order cosmetic shell samples.
+A passive cosmetic transformation targets under five minutes without removing electronics or altering the cradle. Dense-colony transformation is a separate acceptance configuration. Powered fascia accessories may require safe manual disconnection. No hot swapping.
 
-## Toolchain
-CADQuery for parametric geometry and STEP export; VTK for CAD-derived preview renders; optional Blender import script for local use. Later FEA (material properties and boundary conditions required) and thermal/flow modeling plus actual physical test coupons. Git repository not created in this run. No validated manufacturing or electrical specification yet.
+## Industrial design
+The reference enclosure uses bold Japanese consumer-electronics-inspired styling: double-chamfered projecting fascia, asymmetric cutback, recessed I/O, separate status spine, purposeful ventilation, and opaque or translucent finishes. It is one interpretation, not a condition of interoperability.
 
-## Revision 0.3 — recessed rail alternative and mechanism coupons (2026-12-04)
+Commercial model-style kits, themed surfaces, handmade panels and printable community designs should coexist. Color can express role or personal taste, not compatibility.
 
-R02 remains the visual reference and baseline. R03 is a mechanical experiment, not a released standard. The original external lock-strip geometry remains an option for simpler straight stacks. R03 investigates a narrower, buried constant-section double-hook key for dense grids; this is a deliberate design decision, not a user-approved freeze. It retains the undercut capture principle and rear-to-front insertion. The nominal 220 x 220 x 55 mm core, 35 mm fascia and 0.30 mm inter-node seam remain provisional. The compact rail is centered 6.8 mm inward from each outer edge, with an approximately 0.25 mm pocket clearance. Rounded pocket offsets reduce sharp offset artifacts. The final analytic 2x2 section has 1.888 mm minimum key-key separation and 1.388 mm minimum ligament between pocket profiles; these are geometric measurements, not material strength. Early 6.0 mm inset study left only 0.195 mm ligament; rejected. Four corner coupons use the actual candidate beam cross-section, not a solid filled block. Keys are deliberately independent; each slides along y from the rear, and a rear-accessible positive axial detent is still needed. Narrow hooks, long channels, manufacturability, print orientation and tolerances require real testing.
+## Engineering
+Prioritize hobbyist printing, replaceable wear parts, positive retention, independent load paths, safe ventilation, and reproducible parametric models. The first hardware-specific reference is the standard Dell Wyse 5070; actual board dimensions remain to be measured.
 
-The full r03 grid integrates the recessed slots into the structural frame and adjusts the sled guide interface. A 403 mm swept prism represents each 195 mm key moving from y=220 to y=12. All eight such envelopes clear modeled stationary geometry at nominal dimensions; separate section checks show key-key separation and direct separation/shear interference at sampled displacements. No claim about arbitrary rotations, strength, fatigue, thermal expansion or assembly under load. The nominal frame remains valid as one solid. Actual PCB and port coordinates remain unknown. The existing r02 exterior and top-key proxy are retained in the full-grid CAD; the functional latches are separate test fixtures, not yet integrated.
-
-Two local mechanism coupons model the proposed service sequence. The lift key has an accessible front-open finger recess and 4 mm upward travel, reaching z=24 mm within a z=27.5 mm fascia envelope. Its hook clears the keeper at release. In the second fixture a hidden press bolt drops 3 mm out of a sled notch. Both mechanisms obstruct withdrawal when locked and have no detected interference at the released extraction samples. The rear guide gate, end stops, return springs, detents, captivity under handling, finger ergonomics, and combined fascia-hides-sled-release interlock are not yet engineered. The lift coupon is not a complete captive assembly. The full grid still has side power access and blocked vent issues. No hardware was physically tested; do not power enclosed or stacked boards before thermal and electrical validation.
-
-Next gate: print representative rail and latch coupons, validate tolerance, select a manufacturable channel and spring/retention method; measure a real Wyse 5070 board. Integrate front-access actuation, actual cable/connector paths and rear axial key retention before commissioning a full chassis. Preserve signature fascia, fixed spine, original cooling assembly and safe OEM grounding. No load-rated wall mounts, shared power, eGPU or hot-swap claims.
-
-## Revision 0.4 — unified joinery (supersedes previous front-release proposals)
-- F0 is the plane at y=0, the upper cradle front edge, motherboard proxy front edge and caddy front edge. Front is negative y. Lower nose extends 20 mm forward of F0. The board is a conservative 184×184×35.6 mm gross proxy, not a measured PCB. Model-specific connectors may project beyond F0.
-- Fascia first, caddy second: a recessed sideways-operated fascia slider in a front-access pocket (5 mm modeled travel); the old top-key opening is closed. The pocket is intentionally front-accessible for adjacent nodes. The orange caddy release is concealed by the installed fascia and drops 5 mm; the highest point then sits 0.6 mm below the tray floor. It engages the caddy, not the PCB. Spring return, captive guides, positive end stops and automatic insertion ramps are NOT engineered in this revision.
-- Internal caddy rails and smaller fascia rails use the positive half of the r03 double-hook profile, transformed/scaled. Nominal pocket offset 0.25 mm. Minimum geometric ligament between internal caddy pockets and external docking pockets is 1.7569 mm, not a strength rating. The caddy runner and bed are currently one solid; replaceable runner attachment is future work.
-- Retain r03 220×220×55 mm core and external recessed grid-key architecture. The archived r03 cradle STEP did not match the r03 rail source in a sweep check; regenerate it from `rail_grid.py` rather than reuse that STEP. New cradle passes all eight source-model swept key corridors; representative reimported STEP corridor also passes. The legacy STEP in baseline is provenance only.
-- 16 valid individual solids; zero nominal inter-part overlap; 6/6 fascia actuator and 6/6 caddy release positions clear; released fascia 11/11 and released caddy 14/14 sampled positions clear. Locked translation intersects retaining feature at 0.5 mm for each. Internal runner cross-section resisted four transverse displacement directions at 0.5 mm; no strength/fatigue implications. One small straight probe is blocked by fascia and clear after removal, not a finger ergonomics test.
-- Fixed status spine is relieved locally for the new caddy runners. Its side power button remains a dense-row access issue. Styling still mechanical blockout; actual I/O, connector extensions, rear plate attachment, board fasteners, grounding, cooling, spring design, tolerances, and physical validation remain pending. No hot swap. Switch off and disconnect cables before service. No load rating or physical testing.
+See [module specification](specifications/MODULES.md), [compatibility](specifications/COMPATIBILITY.md), [ADRs](adr/README.md) and [engineering evidence](../engineering/README.md).

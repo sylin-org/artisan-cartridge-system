@@ -8,6 +8,17 @@
 - [ ] Establish tolerance ranges, material assumptions, preliminary force estimates and failure cases.
 - [ ] Generate rail, latch and front-service-section coupons; add regression tests and document results.
 
+## Parallel work: modular surfaces and kit interfaces
+- [ ] Define face/depth pitches, tolerances, skin guides and printable compatibility gauges.
+- [ ] Engineer exchange of all four surfaces without removing caddy or structural keys.
+- [ ] Test standalone and dense-colony extraction, including trapped bottom/side panels.
+- [ ] Build front-section and panel coupons.
+- [ ] Specify F1/D1 and F1/D2 kits and investigate dual-5070 fit.
+- [ ] Prototype universal tray: adjustable supports, soft pads, tension straps, positive stops and generic rear guard.
+- [ ] Validate universal tray with SBC and inert surrogates, band failure, preload, aging, clearance and cable strain.
+- [ ] Physically time the five-minute transformation in supported configurations.
+- [ ] Validate multipart FDM strategy and materials.
+
 ## Parallel work: Wyse 5070
 - [ ] Measure actual PCB outline, mounting holes, component envelope, connector positions, OEM cooling and grounding.
 - [ ] Design board-specific retention and rear I/O plate. Do not load the PCB via the caddy latch.
