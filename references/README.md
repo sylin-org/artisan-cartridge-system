@@ -12,4 +12,4 @@ Preserve the project's reference images as part of its design history, with sour
 ## Design intent
 Keep the double-chamfered projecting fascia, asymmetrical cutback, right status spine, side power control, diagonal grilles, interchangeable color and instrument modules, and rectangular structural stacking envelope. Preserve the visual identity while refining mechanical details.
 
-Images are not yet imported in this bootstrap; binary transfer is pending.
+The four ChatGPT-generated concept renders are available in the [ideation gallery](../reference/ideation/README.md). Other historical references and CAD-derived images remain pending import.

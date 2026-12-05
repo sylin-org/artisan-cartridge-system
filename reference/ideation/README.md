@@ -1,0 +1,19 @@
+# ACS ideation gallery
+
+AI-generated industrial-design explorations. These images are **not CAD-derived, dimensionally validated or approved for manufacturing**. They are visual references for future mechanical and aesthetic development, not evidence of implemented geometry.
+
+## Vermilion enclosure
+![Vermilion enclosure](vermilion-enclosure.webp)
+
+## Exploded transformation kit
+![Exploded transformation kit](exploded-transformation-kit.webp)
+
+## Universal caddy — enclosed mini-PC
+![Universal caddy with mini PC](universal-caddy-mini-pc.webp)
+
+## Universal caddy — single-board computer
+![Universal caddy with SBC](universal-caddy-sbc.webp)
+
+Concept imagery may depict non-normative fasteners, latches, controls or panel removal directions. The bare-board strap illustration is not a mounting instruction: restraints must act on safe mounting zones or protective carriers, not delicate components. The normative interface and safety requirements live in the ACS specifications.
+
+All four images were generated in ChatGPT for the ACS design exploration, and are stored as full-resolution WebP copies.

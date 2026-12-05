@@ -15,6 +15,7 @@ The enclosure should outlive the electronics. Standardize what connects; liberat
 - [Roadmap](ROADMAP.md)
 - [Architecture decisions](docs/adr/README.md)
 - [Engineering evidence](engineering/README.md)
+- [Industrial design ideation gallery](reference/ideation/README.md)
 
 ## Status
 Experimental specification in development. Interfaces, load ratings, thermal behavior, board fit and manufacturing tolerances are not qualified. No hot swapping. Power down and disconnect relevant power before service. License selection is pending; public visibility does not itself grant a license.
