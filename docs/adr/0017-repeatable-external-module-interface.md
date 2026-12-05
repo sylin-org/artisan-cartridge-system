@@ -1,6 +1,6 @@
 # ADR 0017 — Repeatable external module interface
 
-Status: Proposed
+Status: Superseded by [ADR 0018](0018-direct-slide-decorative-plates.md) — the inward ribbon attachment was a misinterpretation of the creator's proposal. Preserved for decision history.
 Date: 2026-12-05
 
 ## Context

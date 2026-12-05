@@ -80,10 +80,10 @@ Do not order a complete glossy shell before physical fit, retention, ventilation
 - [ ] Physically validate strength, joint slip, creep and fatigue before declaring a load rating.
 - [ ] Decide whether ADR 0016 supersedes or complements ADRs 0003/0005; maintain greenfield specifications after decision.
 
-## Repeatable external module interface
-- [x] Record common joining ribbon and outward-facing rail propagation on decorative modules (ADR 0017).
-- [ ] Model mating and pass-through overlay coupons using a single candidate ribbon profile.
-- [ ] Evaluate interface datum and grid pitch with bare, single-overlay and double-overlay assemblies.
-- [ ] Verify corner ligament, insertion and axial retention in 2x2 arrangements.
-- [ ] Compare nonstructural trim with structural bypass versus load-rated pass-through panels.
-- [ ] Validate safe removal sequence and material/load limits using inert physical coupons.
+## Direct-slide decorative plates (ADR 0018)
+- [x] Correct the attachment model: direct complementary host/overlay slides, no inward joining ribbon; replicated outward docking rails.
+- [ ] Model bare and equally decorated vertical stacks, demonstrating the same ribbon at either outward rail plane.
+- [ ] Test positive capture, axial retention, clear insertion corridors, rail alignment and corner ligament.
+- [ ] Evaluate added width, mixed bare/decorated and unequal thickness cases, and 2x2 grid compatibility.
+- [ ] Validate compression bearing paths and inter-node shear/separation transfer through directly engaged decorative plates or independent structural bypasses.
+- [ ] Verify safe supported removal and physical load, creep, wear and print tolerances.
