@@ -70,3 +70,12 @@ Do not order a complete glossy shell before physical fit, retention, ventilation
 - [ ] Validate spring force, notch/crossbar strength, FDM fit and wear using inert coupons before printing full chassis.
 - [ ] Adapt to bottom and both side panels, then integrate fascia/caddy spring-return and docking-strip retention.
 - [ ] Validate actual hardware, thermal behavior, safe service and five-minute transformation physically.
+
+## Structural panel joinery investigation
+- [x] Record creator's positive/negative rail concept, rear-caddy assembly sequence and architecture tradeoffs (ADR 0016).
+- [ ] Create parametric corner coupons with distinct load-bearing shoulders and captive hooks.
+- [ ] Model four-plate box, rear closure and independently retained rear caddy; preserve approved fascia.
+- [ ] Compare structural, retained-cradle and hybrid load paths, mass, service access and printability.
+- [ ] Regress external interlock clearances, rail insertion, axial locks and supported disassembly.
+- [ ] Physically validate strength, joint slip, creep and fatigue before declaring a load rating.
+- [ ] Decide whether ADR 0016 supersedes or complements ADRs 0003/0005; maintain greenfield specifications after decision.

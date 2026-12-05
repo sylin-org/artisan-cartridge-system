@@ -20,3 +20,5 @@ The full CAD archive and reference images are not yet imported; recorded checks 
 - [r07 — Transformation](r07-transformation/README.md): integrated four forward-sliding surfaces, nominal full-length panel corridors in a 2×2 colony, standard caddy motion regression and conservative universal-caddy added-volume regression. [Exact archive and reconstruction](r07-transformation/artifacts/README.md). Front retainers, physical validation and timing remain open.
 
 - [r08 — The Art of the Click](r08-click/README.md): top-panel edge and central retainer candidates, spring estimates, STEP reimport and negative captivity probes. [Complete archive](r08-click/artifacts/README.md). Captive guide, other three panel retainers, physical validation and timing remain open.
+
+- [Structural panel joinery](structural-joinery/README.md): proposed architecture and validation plan; no new CAD or test results yet.
