@@ -38,3 +38,10 @@
 | r1.0 | Open hardware release — validated interfaces, evidence, manufacturing docs and explicit license |
 
 Do not order a complete glossy shell before physical fit, retention, ventilation and electrical safety gates. Preserve the original exterior-lock strip sketch alongside the recessed candidate; do not silently freeze an experimental variant.
+
+## Reference enclosure: form and function
+- [x] Establish reference industrial design contract (ADR 0012).
+- [x] Reconcile initial fascia profile and diagonal grille with r04 geometry; record nominal regression (r06-form).
+- [ ] Refine 45-degree plan cutback, status spine, recessed release, port details and surface transitions; review against reference.
+- [ ] Integrate independent sliding surfaces and universal caddy with the revised exterior; resolve blocked skin exits and preserve mechanical load paths.
+- [ ] Validate thermal, structural, printability and physical service gates; produce CAD-derived Blender renders.

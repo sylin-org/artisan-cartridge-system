@@ -15,3 +15,4 @@ Public specifications describe current design in present tense. ADRs record cont
 | [0009](0009-documentation-policy.md) | Greenfield public docs; ADRs for history | Accepted |
 | [0010](0010-universal-caddy.md) | Universal caddy for unsupported hardware | Accepted |
 | [0011](0011-independent-surface-tracks.md) | Independent longitudinal surface tracks | Proposed |
+| [0012](0012-reference-design-contract.md) | Industrial design as a reference-implementation requirement | Accepted |

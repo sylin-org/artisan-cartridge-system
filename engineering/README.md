@@ -12,3 +12,5 @@ The full CAD archive and reference images are not yet imported; recorded checks 
 - [r0.5-A surface-track experiment](r05A/README.md) and [recorded checks](r05A/checks.json): partial section geometry, two front-exit blockers; not an integrated chassis.
 
 - [CAD visualization snapshot and reproducibility instructions](rendering/README.md): original mesh exports and rendering script. Full parametric CAD archives are still pending.
+
+- [Form reconciliation experiment](r06-form/README.md) and [recorded checks](r06-form/checks.json): revised r04 fascia and diagonal grille, not integrated r05 surfaces/caddy.

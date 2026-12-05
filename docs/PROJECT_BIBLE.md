@@ -22,7 +22,7 @@ Ordinary enclosure service is tool-free. Release the fascia, slide it forward, t
 A passive cosmetic transformation targets under five minutes without removing electronics or altering the cradle. Dense-colony transformation is a separate acceptance configuration. Powered fascia accessories may require safe manual disconnection. No hot swapping.
 
 ## Industrial design
-The reference enclosure uses bold Japanese consumer-electronics-inspired styling: double-chamfered projecting fascia, asymmetric cutback, recessed I/O, separate status spine, purposeful ventilation, and opaque or translucent finishes. It is one interpretation, not a condition of interoperability.
+The reference enclosure uses bold Japanese consumer-electronics-inspired styling: double-chamfered projecting fascia, asymmetric cutback, recessed I/O, separate status spine, purposeful ventilation, and opaque or translucent finishes. It is one interpretation, not a condition of interoperability. The [reference industrial design contract](specifications/REFERENCE_DESIGN.md) governs the reference enclosure: visual review of actual CAD and mechanical regression are separate acceptance gates.
 
 Commercial model-style kits, themed surfaces, handmade panels and printable community designs should coexist. Color can express role or personal taste, not compatibility.
 
