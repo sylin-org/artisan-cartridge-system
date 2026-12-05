@@ -29,3 +29,5 @@ Public specifications describe current design in present tense. ADRs record cont
 | [0023](0023-preferred-70mm-reference-envelope.md) | Prefer a 70 mm reference cartridge height | Superseded by 0024 |
 | [0024](0024-modular-40mm-height-pitch.md) | Modular 40 mm height pitch and multi-caddy cartridges | Accepted development direction |
 | [0025](0025-repeatable-internal-caddy-levels.md) | Repeatable internal caddy levels | Accepted design intent |
+| [0026](0026-structural-reference-baseline.md) | Consolidate the next structural reference baseline | Proposed |
+| [0027](0027-asymmetric-structural-floor.md) | Square roof and forward-projecting structural floor | Accepted design intent |

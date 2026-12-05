@@ -4,7 +4,9 @@
 
 ACS is a modular, repairable physical form factor for desktop computing cartridges. Reclaimed thin clients, contemporary mini-PCs, single-board computers and purpose-built appliances share a physical interface without requiring a common motherboard format.
 
-Choose a fascia, four exterior surfaces, a structural cradle and a compatible sliding caddy. Build a single computer or connect several into a colony. Change its appearance without replacing its electronics.
+Choose a fascia, a structural shell kit, a compatible sliding caddy and optional decorative plates. Build a single computer or connect several into a colony. Change its appearance without replacing its electronics.
+
+The development candidate uses four direct-sliding structural plates, side-plate bearing and registration, rear-loading caddies and a nominal 40 mm height grid. Its geometry and physical performance are not yet validated; retained-cradle CAD is preserved as a comparison.
 
 The enclosure should outlive the electronics. Standardize what connects; liberate everything else.
 
@@ -15,6 +17,7 @@ The enclosure should outlive the electronics. Standardize what connects; liberat
 - [Roadmap](ROADMAP.md)
 - [Architecture decisions](docs/adr/README.md)
 - [Engineering evidence](engineering/README.md)
+- [Architecture reassessment](engineering/reassessment/README.md)
 - [Industrial design ideation gallery](reference/ideation/README.md)
 
 ## Status

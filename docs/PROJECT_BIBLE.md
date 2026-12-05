@@ -1,32 +1,20 @@
 # Artisan Cartridge System — project bible
 
 ## Mission
-Make computing a tactile, creative, repairable hobby. Give discarded and modern small computers a shared physical language, equally at home under the stairs or on a desk. Owners can print compatible parts, buy finished kits, or design their own.
+Make computing a tactile, creative, repairable hobby. Reclaimed thin clients and contemporary small computers share a physical language. ACS standardizes cartridge interfaces, not motherboards, operating systems, styles or functions. The enclosure should outlive its electronics.
 
-ACS standardizes cartridge interfaces, not motherboards, operating systems, visual styles or computing roles. The enclosure should outlive its electronics.
+## Development architecture
+The structural-panel candidate comprises two load-bearing side plates, positive-railed top and bottom plates, structural closures, rear-loading caddies, a removable fascia and optional decorative overlays. Captive sliding joints and positive axial retention enable ordinary tool-free assembly. The square W1/D1 top terminates at F0; the non-square bottom projects forward to provide the fascia support/service cavity. Structural side plates carry vertical stack compression through broad bearing lands; registration bosses/recesses locate units and rear-inserted double-hook ribbons secure them. Decorative side plates slide directly onto the structural side plates and reproduce the exterior docking interface at an added width, without interrupting the vertical bearing path.
 
-## Architecture
-- A retained structural cradle carries load paths, docking interfaces and internal caddy guides.
-- Independent sliding left, right, top and bottom surfaces enclose the cradle; cosmetic panels do not carry inter-node loads.
-- An interchangeable fascia defines the front interface independently of depth and can provide connectivity, displays or controls.
-- A hardware-specific sliding caddy holds electronics and a rear I/O panel. It may carry multiple boards when validated.
-- A generic universal caddy provides an entry point for unsupported hardware, including single-board computers, using configurable restraints and optional compliant positioning pads without a bespoke rear I/O plate.
-- A persistent status spine and power control remain independent of the cosmetic theme.
-- Common captive undercut rail principles guide caddy, fascia and external locking strips. Positive latches retain components along their sliding axes.
-- Neighboring cradles connect with independent rear-inserted locking strips. Vertical and horizontal assemblies are intended use cases.
-- Compatible dimensional classes enable larger enclosures, networking blades and expansion cartridges. Future electrical and power interfaces are separate specifications.
+A nominal 40 mm height pitch defines H1 and H2 (80 mm); two seated H1s equal one H2. Identical H1 caddies occupy repeated internal levels, with optional intermediate guides for H2. Width/depth classes, mating dimensions and actual hardware fit remain provisional. Use a model-specific caddy with rear I/O or a universal bed with suitable supports and restraints. Keep structural closure and electronics independent.
 
 ## Service and customization
-Ordinary enclosure service is tool-free. Release the fascia, slide it forward, then operate the exposed caddy latch. The latch retracts below the travel plane. Mechanical loads must not be transferred through fragile PCB components or connectors. Retain necessary OEM cooling and grounding hardware.
-
-A passive cosmetic transformation targets under five minutes without removing electronics or altering the cradle. Dense-colony transformation is a separate acceptance configuration. Powered fascia accessories may require safe manual disconnection. No hot swapping.
+Use front-inserted shell plates and fascia; caddies insert from the rear with independent positive retention. Exact closure, latch, cable and service geometry remains open. No hot swap. Keep OEM cooling/grounding where necessary. The passive cosmetic transformation target is under five minutes for supported configurations. Releasing a decorated inter-node connection may require safe support; do not remove loaded structural members. Dense-colony transformation must be independently qualified.
 
 ## Industrial design
-The reference enclosure uses bold Japanese consumer-electronics-inspired styling: double-chamfered projecting fascia, asymmetric cutback, recessed I/O, separate status spine, purposeful ventilation, and opaque or translucent finishes. It is one interpretation, not a condition of interoperability. The [reference industrial design contract](specifications/REFERENCE_DESIGN.md) governs the reference enclosure: visual review of actual CAD and mechanical regression are separate acceptance gates.
-
-Commercial model-style kits, themed surfaces, handmade panels and printable community designs should coexist. Color can express role or personal taste, not compatibility.
+Double-chamfered projecting fascia, asymmetric cutback, recessed connectivity, independent status spine and controls, purposeful ventilation, opaque or translucent finishes. The Sony HitBit HB-F1XD informs the reference design, not compatibility. H1 and H2 are siblings rather than stretched copies. Commercial model-style kits, themed surfaces, handmade panels and printable designs coexist. See [reference design contract](specifications/REFERENCE_DESIGN.md).
 
 ## Engineering
-Prioritize hobbyist printing, replaceable wear parts, positive retention, independent load paths, safe ventilation, and reproducible parametric models. The first hardware-specific reference is the standard Dell Wyse 5070; actual board dimensions remain to be measured.
+Prioritize hobbyist printing, replaceable wear parts, independent load paths, safe airflow and reproducible parametric CAD. First hardware-specific target is the standard Wyse 5070; actual donor measurements are pending. Optional illumination, telemetry, power and expansion do not define core compatibility.
 
-See [module specification](specifications/MODULES.md), [compatibility](specifications/COMPATIBILITY.md), [ADRs](adr/README.md) and [engineering evidence](../engineering/README.md).
+The architecture is a development candidate, not validated or frozen. See [module specification](specifications/MODULES.md), [acceptance](specifications/COMPATIBILITY.md), [ADRs](adr/README.md) and [engineering reassessment](../engineering/reassessment/README.md).

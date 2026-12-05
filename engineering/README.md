@@ -22,3 +22,5 @@ The full CAD archive and reference images are not yet imported; recorded checks 
 - [r08 — The Art of the Click](r08-click/README.md): top-panel edge and central retainer candidates, spring estimates, STEP reimport and negative captivity probes. [Complete archive](r08-click/artifacts/README.md). Captive guide, other three panel retainers, physical validation and timing remain open.
 
 - [Structural panel joinery](structural-joinery/README.md): proposed architecture and validation plan; no new CAD or test results yet.
+
+- [Architecture reassessment and S01 candidate](reassessment/README.md): current development direction, reuse assessment and gates. Historical roadmap and bible preserved. No new CAD checks.
