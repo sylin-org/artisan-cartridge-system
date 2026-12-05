@@ -20,3 +20,6 @@ The decorative plate attaches directly to the host side plate using complementar
 
 ## Structural bearing and stack registration (ADR 0019)
 Treat direct upper/lower structural side-plate contact as the primary gravity load path, regardless of cosmetic finish. Add complementary vertical-seating registration features and broad bearing lands; reserve clearance for the decorative seam. Test boss/recess seating without tip bottoming, two-axis slip (including the free axis of continuous grooves), ribbon retention, tolerance variation, cumulative and eccentric compression, creep, uplift and failure cases. Compare bare and decorated configurations under the same loads. No dimensional or material freeze and no new validation evidence.
+
+## Optional illuminated ribbons (ADR 0020)
+Investigate a clear/tinted/diffusing key or independent optical insert, with removable low-voltage LED end illumination. Preserve structural bearing, insertion and detent clearances; qualify retention material independently from optical appearance. No change to the core interface or qualification status.
