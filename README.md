@@ -19,3 +19,5 @@ The enclosure should outlive the electronics. Standardize what connects; liberat
 
 ## Status
 Experimental specification in development. Interfaces, load ratings, thermal behavior, board fit and manufacturing tolerances are not qualified. No hot swapping. Power down and disconnect relevant power before service. License selection is pending; public visibility does not itself grant a license.
+
+[CAD-derived engineering visualization gallery](reference/cad-derived/README.md) — actual exported geometry, separate from industrial-design ideation.
