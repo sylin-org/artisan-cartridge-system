@@ -1,6 +1,6 @@
 # ADR 0023 — Prefer a 70 mm reference cartridge height
 
-Status: Accepted development direction; dimensions not qualified or frozen
+Status: Superseded by [ADR 0024](0024-modular-40mm-height-pitch.md) (40 mm grid pitch; 80 mm double height). Preserved for decision history.
 Date: 2026-12-05
 Refines: ADR 0022.
 

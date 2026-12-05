@@ -108,3 +108,11 @@ Do not order a complete glossy shell before physical fit, retention, ventilation
 - [ ] Validate actual donor fit and thermal behavior, including intact-device universal caddy and multi-board layouts.
 - [x] Select 70 mm as preferred external core height for the next structural prototype (ADR 0023); dimensional freeze remains pending.
 - [ ] Regenerate structural joinery, registration, decorative direct-slide profiles, caddy and fascia at the preferred height; compare against the HB-F1XD-inspired design contract. Do not stretch the previous CAD indiscriminately.
+
+## Modular height grid (ADR 0024)
+- [x] Adopt 40 mm H1 / 80 mm H2 as preferred development direction; supersede single 70 mm target.
+- [ ] Establish exact structural bearing datums and seam allowance so two H1 equal one H2.
+- [ ] Measure Wyse 5070 electronics and cooling stack-up; validate H1 rather than relying on OEM shell thickness.
+- [ ] Model H2 tall single-caddy and two-caddy variants with removable intermediate runners, independent rear release and I/O, power and airflow paths.
+- [ ] Regress H1/H2 mixed-height docking, registration and outward decorative rail replication.
+- [ ] Develop H1 and H2 reference fascias and validate physical fit, printability, structural loads and cooling before freezing dimensions.

@@ -12,7 +12,7 @@ Width W, height H and depth D are independent grid classes. The fascia is indexe
 | FH2 | 1 | 2 |
 | FWH2 | 2 | 2 |
 
-D1 is standard depth; D1.5 and D2 are candidate intermediate and double-depth classes. F1D2 denotes a standard face with a double-depth body. Grid pitches must account for seams and mating datums. The exploratory reference core is 220 × 220 × 55 mm (W × D × H), plus a 35 mm fascia; these are not normative dimensions.
+D1 is standard depth; D1.5 and D2 are candidate intermediate and double-depth classes. F1D2 denotes a standard face with a double-depth body. Grid pitches must account for seams and mating datums. The reference development target is a 40 mm vertical grid pitch (H1 nominal 40 mm, H2 nominal 80 mm). Structural bearing datums define pitch; seated H1 pairs must match H2 height. The provisional footprint is 220 × 220 mm and the fascia projection 35 mm; these are not normative dimensions. H1 targets thin donor assemblies; H2 supports a taller single caddy or optional intermediate guides for multiple independently retained caddies, subject to validation. Mixed-height docking must be evaluated on the common height grid.
 
 ## Parts
 | Identifier | Meaning |
@@ -23,7 +23,8 @@ D1 is standard depth; D1.5 and D2 are candidate intermediate and double-depth cl
 | S-F1-D2-L/R/T/B | Four distinct double-depth surface parts |
 | K-F1-D1 / K-F1-D2 | Matched four-surface kits |
 | T-F1-D1-5070 | Wyse 5070 caddy with rear I/O panel |
-| T-F1-D2-2x5070 | Candidate dual-5070 caddy |
+| T-F1-D2-2x5070 | Candidate dual-5070 caddy, in depth |
+| T-FH2-D1-2x5070 | Candidate H2 dual-caddy assembly, in height |
 | T-F1-D1-UNI | Universal mounting tray, no model-specific backplate |
 | J-CORE-01 | Candidate common joinery kit |
 

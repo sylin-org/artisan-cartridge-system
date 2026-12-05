@@ -26,4 +26,5 @@ Public specifications describe current design in present tense. ADRs record cont
 | [0020](0020-illuminated-joining-ribbons.md) | Optional illuminated joining ribbons | Proposed |
 | [0021](0021-addressable-telemetry-lighting.md) | Optional addressable telemetry lighting | Proposed |
 | [0022](0022-base-height-envelope-study.md) | Reevaluate base cartridge height against modern mini-PCs | Proposed |
-| [0023](0023-preferred-70mm-reference-envelope.md) | Prefer a 70 mm reference cartridge height | Accepted development direction |
+| [0023](0023-preferred-70mm-reference-envelope.md) | Prefer a 70 mm reference cartridge height | Superseded by 0024 |
+| [0024](0024-modular-40mm-height-pitch.md) | Modular 40 mm height pitch and multi-caddy cartridges | Accepted development direction |
