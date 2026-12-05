@@ -87,3 +87,10 @@ Do not order a complete glossy shell before physical fit, retention, ventilation
 - [ ] Evaluate added width, mixed bare/decorated and unequal thickness cases, and 2x2 grid compatibility.
 - [ ] Validate compression bearing paths and inter-node shear/separation transfer through directly engaged decorative plates or independent structural bypasses.
 - [ ] Verify safe supported removal and physical load, creep, wear and print tolerances.
+
+## Direct structural bearing and registration (ADR 0019)
+- [x] Record primary gravity load path through contacting structural side plates, independent of cosmetic finish and ribbons.
+- [ ] Model broad bearing lands and complementary top recess/bottom protrusion; compare discrete and interrupted registration geometries.
+- [ ] Verify seating, two-axis restraint, decorative seam clearance and ribbon engagement in bare and decorated vertical pairs.
+- [ ] Compare wall thickness, bearing area, pocket roots and print tolerances; calculate declared stack load cases and eccentricity.
+- [ ] Test inert coupons and stacked assemblies for compression, shear, uplift, racking, elevated-temperature creep and cycle life before rating.

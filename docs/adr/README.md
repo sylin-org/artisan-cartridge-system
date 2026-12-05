@@ -22,3 +22,4 @@ Public specifications describe current design in present tense. ADRs record cont
 | [0016](0016-structural-sliding-panel-enclosure.md) | Structural sliding-panel enclosure | Proposed |
 | [0017](0017-repeatable-external-module-interface.md) | Repeatable external module interface | Superseded by 0018 |
 | [0018](0018-direct-slide-decorative-plates.md) | Direct-slide decorative plates with replicated docking rails | Accepted design intent |
+| [0019](0019-structural-bearing-and-stack-registration.md) | Direct structural bearing and stack registration | Accepted design intent |
