@@ -1,0 +1,343 @@
+{
+  "parameters": {
+    "F0_y_mm": 0,
+    "nose_forward_mm": 20,
+    "core_mm": [
+      220,
+      220,
+      55
+    ],
+    "fascia_slider_travel_mm": 5.0,
+    "caddy_press_mm": 5.0,
+    "profile_nominal_clearance_mm": 0.25
+  },
+  "validity": {
+    "cradle": true,
+    "top_skin": true,
+    "bottom_skin": true,
+    "fascia": true,
+    "status_spine": true,
+    "port_insert_PROXY": true,
+    "power_button_PROXY": true,
+    "led_0_PROXY": true,
+    "led_1_PROXY": true,
+    "led_2_PROXY": true,
+    "led_3_PROXY": true,
+    "caddy": true,
+    "board_envelope_PROXY": true,
+    "rear_plate_PROXY": true,
+    "fascia_slider": true,
+    "caddy_release": true
+  },
+  "locked_overlaps": {},
+  "fascia_actuation": [
+    {
+      "x": 0,
+      "collisions": {}
+    },
+    {
+      "x": 1,
+      "collisions": {}
+    },
+    {
+      "x": 2,
+      "collisions": {}
+    },
+    {
+      "x": 3,
+      "collisions": {}
+    },
+    {
+      "x": 4,
+      "collisions": {}
+    },
+    {
+      "x": 5,
+      "collisions": {}
+    }
+  ],
+  "fascia_pull": [
+    {
+      "state": "released",
+      "draw": 0,
+      "collisions": {}
+    },
+    {
+      "state": "locked",
+      "draw": 0.5,
+      "collisions": {
+        "fascia_slider|cradle": 0.96
+      }
+    },
+    {
+      "state": "released",
+      "draw": 0.5,
+      "collisions": {}
+    },
+    {
+      "state": "locked",
+      "draw": 1,
+      "collisions": {
+        "fascia_slider|cradle": 3.36
+      }
+    },
+    {
+      "state": "released",
+      "draw": 1,
+      "collisions": {}
+    },
+    {
+      "state": "locked",
+      "draw": 2,
+      "collisions": {
+        "fascia_slider|cradle": 8.16
+      }
+    },
+    {
+      "state": "released",
+      "draw": 2,
+      "collisions": {}
+    },
+    {
+      "state": "locked",
+      "draw": 4,
+      "collisions": {
+        "fascia_slider|cradle": 3.84
+      }
+    },
+    {
+      "state": "released",
+      "draw": 4,
+      "collisions": {}
+    },
+    {
+      "state": "locked",
+      "draw": 6,
+      "collisions": {}
+    },
+    {
+      "state": "released",
+      "draw": 6,
+      "collisions": {}
+    },
+    {
+      "state": "released",
+      "draw": 10,
+      "collisions": {}
+    },
+    {
+      "state": "released",
+      "draw": 16,
+      "collisions": {}
+    },
+    {
+      "state": "released",
+      "draw": 25,
+      "collisions": {}
+    },
+    {
+      "state": "released",
+      "draw": 40,
+      "collisions": {}
+    },
+    {
+      "state": "released",
+      "draw": 60,
+      "collisions": {}
+    }
+  ],
+  "caddy_press": [
+    {
+      "press": 0,
+      "collisions": {}
+    },
+    {
+      "press": 1,
+      "collisions": {}
+    },
+    {
+      "press": 2,
+      "collisions": {}
+    },
+    {
+      "press": 3,
+      "collisions": {}
+    },
+    {
+      "press": 4,
+      "collisions": {}
+    },
+    {
+      "press": 5,
+      "collisions": {}
+    }
+  ],
+  "caddy_pull": [
+    {
+      "state": "released",
+      "draw": 0,
+      "collisions": {}
+    },
+    {
+      "state": "locked",
+      "draw": 0.5,
+      "collisions": {
+        "caddy|bolt": 3.2
+      }
+    },
+    {
+      "state": "released",
+      "draw": 0.5,
+      "collisions": {}
+    },
+    {
+      "state": "locked",
+      "draw": 1,
+      "collisions": {
+        "caddy|bolt": 19.2
+      }
+    },
+    {
+      "state": "released",
+      "draw": 1,
+      "collisions": {}
+    },
+    {
+      "state": "locked",
+      "draw": 2,
+      "collisions": {
+        "caddy|bolt": 51.2
+      }
+    },
+    {
+      "state": "released",
+      "draw": 2,
+      "collisions": {}
+    },
+    {
+      "state": "locked",
+      "draw": 4,
+      "collisions": {
+        "caddy|bolt": 99.2
+      }
+    },
+    {
+      "state": "released",
+      "draw": 4,
+      "collisions": {}
+    },
+    {
+      "state": "locked",
+      "draw": 8,
+      "collisions": {
+        "caddy|bolt": 192.0
+      }
+    },
+    {
+      "state": "released",
+      "draw": 8,
+      "collisions": {}
+    },
+    {
+      "state": "released",
+      "draw": 15,
+      "collisions": {}
+    },
+    {
+      "state": "released",
+      "draw": 25,
+      "collisions": {}
+    },
+    {
+      "state": "released",
+      "draw": 40,
+      "collisions": {}
+    },
+    {
+      "state": "released",
+      "draw": 75,
+      "collisions": {}
+    },
+    {
+      "state": "released",
+      "draw": 110,
+      "collisions": {}
+    },
+    {
+      "state": "released",
+      "draw": 150,
+      "collisions": {}
+    },
+    {
+      "state": "released",
+      "draw": 200,
+      "collisions": {}
+    },
+    {
+      "state": "released",
+      "draw": 240,
+      "collisions": {}
+    }
+  ],
+  "caddy_capture_section": {
+    "up": [
+      0.0,
+      0.590116,
+      2.718699,
+      6.332791
+    ],
+    "down": [
+      0.0,
+      0.496381,
+      9.417288,
+      26.627415
+    ],
+    "left": [
+      0.0,
+      1.429074,
+      3.809533,
+      4.63447
+    ],
+    "right": [
+      0.0,
+      1.429074,
+      3.809533,
+      4.63447
+    ]
+  },
+  "external_pocket_min_ligament_to_internal_mm": 1.7569150236318818,
+  "part_solid_counts": {
+    "cradle": 1,
+    "top_skin": 1,
+    "bottom_skin": 1,
+    "fascia": 1,
+    "status_spine": 1,
+    "port_insert_PROXY": 1,
+    "power_button_PROXY": 1,
+    "led_0_PROXY": 1,
+    "led_1_PROXY": 1,
+    "led_2_PROXY": 1,
+    "led_3_PROXY": 1,
+    "caddy": 1,
+    "board_envelope_PROXY": 1,
+    "rear_plate_PROXY": 1,
+    "fascia_slider": 1,
+    "caddy_release": 1
+  },
+  "caddy_release_top_when_pressed_mm": -21.6,
+  "caddy_floor_mm": -21,
+  "front_access_probe_mm3": {
+    "fascia_installed": 36.0,
+    "fascia_removed": 0.0
+  },
+  "external_key_corridors": {
+    "v0_-1": {},
+    "v0_1": {},
+    "v1_-1": {},
+    "v1_1": {},
+    "h0_-1": {},
+    "h0_1": {},
+    "h1_-1": {},
+    "h1_1": {}
+  }
+}

@@ -1,0 +1,25 @@
+# ACS engineering roadmap
+
+## r0.5 — The Art of the Click
+- [ ] Implement replaceable spring-return latch cassettes and captive actuators, with hard stops.
+- [ ] Model automatic engagement ramps; ensure the caddy hook and actuator retract below the caddy travel plane.
+- [ ] Keep fascia release front-accessible in both dense docking orientations. Preserve sequential service and F0.
+- [ ] Add rear-accessible positive axial detents for external double-hook strips.
+- [ ] Establish tolerance ranges, material assumptions, preliminary force estimates and failure cases.
+- [ ] Generate rail, latch and front-service-section coupons; add regression tests and document results.
+
+## Parallel work: Wyse 5070
+- [ ] Measure actual PCB outline, mounting holes, component envelope, connector positions, OEM cooling and grounding.
+- [ ] Design board-specific retention and rear I/O plate. Do not load the PCB via the caddy latch.
+- [ ] Validate cable routing and safe powered-off extraction. No hot swapping.
+
+## Subsequent gates
+| Revision | Gate |
+|---|---|
+| r0.6 | First Contact — physical coupon fit, actuation, repeat cycling and load testing |
+| r0.7 | First Machine — actual Wyse 5070 adaptation and thermal/grounding validation |
+| r0.8 | Industrial Renaissance — refine approved silhouette, colors, materials, CAD-derived Blender imagery |
+| r0.9 | The Colony — eight-node configurations and sustained thermal/mechanical testing |
+| r1.0 | Open hardware release — validated interfaces, evidence, manufacturing docs and explicit license |
+
+Do not order a complete glossy shell before physical fit, retention, ventilation and electrical safety gates. Preserve the original exterior-lock strip sketch alongside the recessed candidate; do not silently freeze an experimental variant.
