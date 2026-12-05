@@ -1,0 +1,70 @@
+{
+  "scope": "constant-section candidate and fixed baseline front obstruction probe; no integrated frame or physical test",
+  "nominal_profile_offset_mm": 0.25,
+  "panels": {
+    "top": {
+      "nominal_frame_overlap_mm2": 0,
+      "external_pocket_gap_mm": 5.86001,
+      "caddy_pocket_gap_mm": 39.43981,
+      "transverse_overlap_at_1mm_mm2": {
+        "up": 5.22543,
+        "down": 4.93196,
+        "left": 2.96741,
+        "right": 2.96741
+      }
+    },
+    "bottom": {
+      "nominal_frame_overlap_mm2": 0,
+      "external_pocket_gap_mm": 5.86001,
+      "caddy_pocket_gap_mm": 4.9348,
+      "transverse_overlap_at_1mm_mm2": {
+        "up": 4.93196,
+        "down": 5.22543,
+        "left": 2.96741,
+        "right": 2.96741
+      }
+    },
+    "right": {
+      "nominal_frame_overlap_mm2": 0,
+      "external_pocket_gap_mm": 5.98655,
+      "caddy_pocket_gap_mm": 6.11124,
+      "transverse_overlap_at_1mm_mm2": {
+        "up": 5.77303,
+        "down": 5.77303,
+        "left": 20.23193,
+        "right": 1.56692
+      }
+    },
+    "left": {
+      "nominal_frame_overlap_mm2": 0,
+      "external_pocket_gap_mm": 5.98655,
+      "caddy_pocket_gap_mm": 6.11124,
+      "transverse_overlap_at_1mm_mm2": {
+        "up": 5.77303,
+        "down": 5.77303,
+        "left": 1.56692,
+        "right": 20.23193
+      }
+    }
+  },
+  "grid": {
+    "skin_count": 16,
+    "skin_frame_overlap_mm2": 0,
+    "max_skin_skin_overlap_mm2": 0,
+    "max_skin_key_overlap_mm2": 0,
+    "min_skin_key_gap_mm": 6.36
+  },
+  "baseline_front_obstructions_mm3": {
+    "top": {},
+    "bottom": {
+      "cradle": 9647.11338
+    },
+    "right": {
+      "status_spine": 933.44327,
+      "power_button_PROXY": 58.90486,
+      "led_0_PROXY": 0.32909,
+      "led_3_PROXY": 0.52909
+    },
+    "left": {}
+  }
+}

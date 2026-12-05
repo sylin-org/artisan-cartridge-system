@@ -8,3 +8,5 @@ Revision-specific records are historical evidence, not normative specifications.
 - [Archive import instructions](r04/IMPORT.md)
 
 The full CAD archive and reference images are not yet imported; recorded checks cannot be reproduced from this repository alone. No physical qualification or manufacturing approval.
+
+- [r0.5-A surface-track experiment](r05A/README.md) and [recorded checks](r05A/checks.json): partial section geometry, two front-exit blockers; not an integrated chassis.

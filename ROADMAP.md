@@ -11,6 +11,10 @@
 ## Parallel work: modular surfaces and kit interfaces
 - [ ] Define face/depth pitches, tolerances, skin guides and printable compatibility gauges.
 - [ ] Engineer exchange of all four surfaces without removing caddy or structural keys.
+  - [x] Nominal four-surface 2×2 cross-section candidate and obstruction probe (r05A).
+  - [ ] Resolve bottom nose and right status spine extraction interference.
+  - [ ] Design individual axial panel retainers and stops; preserve F0, controls and load paths.
+  - [ ] Validate full surface coverage, independent front withdrawal, airflow and physical fit.
 - [ ] Test standalone and dense-colony extraction, including trapped bottom/side panels.
 - [ ] Build front-section and panel coupons.
 - [ ] Specify F1/D1 and F1/D2 kits and investigate dual-5070 fit.
