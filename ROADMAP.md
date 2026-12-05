@@ -45,3 +45,10 @@ Do not order a complete glossy shell before physical fit, retention, ventilation
 - [ ] Refine 45-degree plan cutback, status spine, recessed release, port details and surface transitions; review against reference.
 - [ ] Integrate independent sliding surfaces and universal caddy with the revised exterior; resolve blocked skin exits and preserve mechanical load paths.
 - [ ] Validate thermal, structural, printability and physical service gates; produce CAD-derived Blender renders.
+
+## Form & Function revision B
+- [x] Establish equal-width/depth 45-degree fascia sections and regress affected nominal geometry.
+- [x] Test existing universal-caddy layouts against the revised exported STEP enclosure.
+- [ ] Resolve visible transition gaps, refine release and I/O detailing and achieve aesthetic acceptance.
+- [ ] Integrate all four independent cosmetic surfaces and validate extraction corridors.
+- [ ] Import exact binary dependencies and generated CAD/render assets.

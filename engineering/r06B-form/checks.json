@@ -1,0 +1,213 @@
+{
+  "scope": "r04 fascia correction B; r05A surfaces and r05B caddy not integrated",
+  "valid": {
+    "port_insert_PROXY": true,
+    "led_3_PROXY": true,
+    "power_button_PROXY": true,
+    "caddy": true,
+    "board_envelope_PROXY": true,
+    "top_skin": true,
+    "fascia_slider": true,
+    "fascia": true,
+    "status_spine": true,
+    "rear_plate_PROXY": true,
+    "bottom_skin": true,
+    "cradle": true,
+    "caddy_release": true,
+    "led_1_PROXY": true,
+    "led_0_PROXY": true,
+    "led_2_PROXY": true
+  },
+  "fascia_solid_count": 1,
+  "finish_partition_volume_error_mm3": 4.3e-05,
+  "locked": {},
+  "actuation": [
+    {
+      "mm": 0,
+      "hits": {}
+    },
+    {
+      "mm": 1,
+      "hits": {}
+    },
+    {
+      "mm": 2,
+      "hits": {}
+    },
+    {
+      "mm": 3,
+      "hits": {}
+    },
+    {
+      "mm": 4,
+      "hits": {}
+    },
+    {
+      "mm": 5,
+      "hits": {}
+    }
+  ],
+  "released_fascia": [
+    {
+      "mm": 0,
+      "hits": {}
+    },
+    {
+      "mm": 0.5,
+      "hits": {}
+    },
+    {
+      "mm": 1,
+      "hits": {}
+    },
+    {
+      "mm": 2,
+      "hits": {}
+    },
+    {
+      "mm": 4,
+      "hits": {}
+    },
+    {
+      "mm": 8,
+      "hits": {}
+    },
+    {
+      "mm": 12,
+      "hits": {}
+    },
+    {
+      "mm": 20,
+      "hits": {}
+    },
+    {
+      "mm": 35,
+      "hits": {}
+    },
+    {
+      "mm": 55,
+      "hits": {}
+    },
+    {
+      "mm": 75,
+      "hits": {}
+    }
+  ],
+  "locked_withdrawal": [
+    {
+      "mm": 0.5,
+      "hits": {
+        "fascia_slider|cradle": 0.96
+      }
+    },
+    {
+      "mm": 1,
+      "hits": {
+        "fascia_slider|cradle": 3.36
+      }
+    },
+    {
+      "mm": 2,
+      "hits": {
+        "fascia_slider|cradle": 8.16
+      }
+    }
+  ],
+  "released_caddy": [
+    {
+      "mm": 0,
+      "hits": {}
+    },
+    {
+      "mm": 1,
+      "hits": {}
+    },
+    {
+      "mm": 5,
+      "hits": {}
+    },
+    {
+      "mm": 15,
+      "hits": {}
+    },
+    {
+      "mm": 40,
+      "hits": {}
+    },
+    {
+      "mm": 100,
+      "hits": {}
+    },
+    {
+      "mm": 180,
+      "hits": {}
+    },
+    {
+      "mm": 240,
+      "hits": {}
+    }
+  ],
+  "external_key_corridors": {
+    "v0_-1": {},
+    "v0_1": {},
+    "v1_-1": {},
+    "v1_1": {},
+    "h0_-1": {},
+    "h0_1": {},
+    "h1_-1": {},
+    "h1_1": {}
+  },
+  "cradle_solid_count": 1,
+  "spine_solid_count": 1,
+  "fascia_dimensions_mm": {
+    "xmin": -110.0,
+    "xmax": 100.0,
+    "ymin": -35.0,
+    "ymax": 16.0,
+    "zmin": -27.5,
+    "zmax": 27.5
+  },
+  "parameters": {
+    "levels_z_front_y": [
+      [
+        -27.5,
+        -24,
+        10
+      ],
+      [
+        -22,
+        -32,
+        18
+      ],
+      [
+        -16,
+        -35,
+        23
+      ],
+      [
+        18,
+        -29,
+        23
+      ],
+      [
+        23,
+        -26,
+        16
+      ],
+      [
+        27.5,
+        -20,
+        10
+      ]
+    ],
+    "right_plan_cutback_width_mm": 23,
+    "right_plan_cutback_depth_mm": 23,
+    "nominal_section_angle_deg": 45,
+    "F0_y_mm": 0,
+    "nominal_core_mm": [
+      220,
+      220,
+      55
+    ]
+  }
+}

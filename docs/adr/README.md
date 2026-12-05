@@ -16,3 +16,4 @@ Public specifications describe current design in present tense. ADRs record cont
 | [0010](0010-universal-caddy.md) | Universal caddy for unsupported hardware | Accepted |
 | [0011](0011-independent-surface-tracks.md) | Independent longitudinal surface tracks | Proposed |
 | [0012](0012-reference-design-contract.md) | Industrial design as a reference-implementation requirement | Accepted |
+| [0013](0013-versioned-engineering-iterations.md) | Persist every engineering iteration | Accepted |

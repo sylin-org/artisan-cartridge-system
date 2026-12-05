@@ -1,0 +1,76 @@
+{
+  "mini_pc": {
+    "locked_enclosure_hits": {},
+    "withdrawal": [
+      {
+        "mm": 0,
+        "hits": {}
+      },
+      {
+        "mm": 5,
+        "hits": {}
+      },
+      {
+        "mm": 20,
+        "hits": {}
+      },
+      {
+        "mm": 50,
+        "hits": {}
+      },
+      {
+        "mm": 100,
+        "hits": {}
+      },
+      {
+        "mm": 150,
+        "hits": {}
+      },
+      {
+        "mm": 200,
+        "hits": {}
+      },
+      {
+        "mm": 225,
+        "hits": {}
+      }
+    ]
+  },
+  "sbc_carrier": {
+    "locked_enclosure_hits": {},
+    "withdrawal": [
+      {
+        "mm": 0,
+        "hits": {}
+      },
+      {
+        "mm": 5,
+        "hits": {}
+      },
+      {
+        "mm": 20,
+        "hits": {}
+      },
+      {
+        "mm": 50,
+        "hits": {}
+      },
+      {
+        "mm": 100,
+        "hits": {}
+      },
+      {
+        "mm": 150,
+        "hits": {}
+      },
+      {
+        "mm": 200,
+        "hits": {}
+      },
+      {
+        "mm": 225,
+        "hits": {}
+      }
+    ]
+  }
+}
