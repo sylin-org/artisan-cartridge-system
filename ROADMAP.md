@@ -47,3 +47,9 @@ Development candidate S01; no dimensional freeze or physical qualification. Hist
 - [ ] Model screwless 3010 carrier, recessed front intake, guarded duct/plenum and rear exhaust; preserve F0, cassette service and structural joinery.
 - [ ] Compare single/dual H1 fans, H2 larger or per-level intakes, passive fascia and OEM cooling; check actual fit and pressure/thermal/acoustic behavior in stacked configurations.
 - [ ] Prototype optional protected USB-powered fan harness and managed hub/controller variant; validate enumeration or source power policy, inrush, suspend and failure behavior (ADR 0030).
+
+## Fascia accessory joinery (ADR 0031)
+- [x] Establish common slide-on accessory carriers and captive tool-free clamps as design intent.
+- [ ] Model miniature rail coupon and repositionable positive-lock carrier; compare direct-slide and indexed clamp candidates.
+- [ ] Model 3010 fan and USB extension carriers against S01 H1/H2 geometry; verify cassette removal, controls, ducts, wiring and F0 keep-outs.
+- [ ] Test inert coupons for vibration, connector insertion loads, wear, creep, accidental release and print fit before electrical and thermal qualification.
