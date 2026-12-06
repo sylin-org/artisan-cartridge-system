@@ -55,3 +55,8 @@ Development candidate S01; no dimensional freeze or physical qualification. Hist
 - [ ] Test inert coupons for vibration, connector insertion loads, wear, creep, accidental release and print fit before electrical and thermal qualification.
 - [x] Define fascia endcaps as secondary accessory-rail stops (ADR 0032).
 - [ ] Model transverse rail loading, local clamps, endcap capture and positive endcap release; verify left-end service without disturbing right-end wiring and evaluate blocked-side access.
+
+## Manufacturing service reconnaissance
+- [x] Research industrial printing services, finishes, preliminary H1 budgets and quote strategy ([research](research/manufacturing/printing-services/README.md)).
+- [ ] Generate a process-specific quote/coupon pack with rail clearance variants, straightness witness and cosmetic sample; compare delivered quotes before purchase.
+- [ ] Qualify coupon fit and finish, then quote complete revised inert H1 assembly.
