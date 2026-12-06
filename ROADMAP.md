@@ -53,3 +53,5 @@ Development candidate S01; no dimensional freeze or physical qualification. Hist
 - [ ] Model miniature rail coupon and repositionable positive-lock carrier; compare direct-slide and indexed clamp candidates.
 - [ ] Model 3010 fan and USB extension carriers against S01 H1/H2 geometry; verify cassette removal, controls, ducts, wiring and F0 keep-outs.
 - [ ] Test inert coupons for vibration, connector insertion loads, wear, creep, accidental release and print fit before electrical and thermal qualification.
+- [x] Define fascia endcaps as secondary accessory-rail stops (ADR 0032).
+- [ ] Model transverse rail loading, local clamps, endcap capture and positive endcap release; verify left-end service without disturbing right-end wiring and evaluate blocked-side access.

@@ -21,3 +21,6 @@ Individual screwed brackets; permanent adhesive mounts; bespoke snap fits per fa
 
 ## Validation
 Model a short rail coupon, fan carrier and USB carrier with independently operable captive clamps. Check insertion/removal, axial retention, tolerance, accidental release, repeated cycles, fan vibration, connector insertion loads, wire bend radius, airflow area and endcap/cassette/caddy clearances in H1 and H2. Ensure rails do not obstruct the recessed intake, structural joinery or safe service. Compare material creep and printability. No CAD, load, electrical or thermal tests were performed in recording this decision; no dimensions are frozen.
+
+## Rail-end clarification
+[ADR 0032](0032-fascia-endcap-rail-stops.md) defines transverse carrier loading and the lozenge endcaps as secondary axial escape stops, with individual clamps retaining carrier positions.
