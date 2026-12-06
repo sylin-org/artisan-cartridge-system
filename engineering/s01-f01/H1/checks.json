@@ -1,0 +1,60 @@
+{
+  "height_mm": 40,
+  "roof_bbox_mm": [
+    220.0,
+    220.0
+  ],
+  "floor_bbox_mm": [
+    220.0,
+    238.0
+  ],
+  "side_outer_width_mm": 228,
+  "nose_mm": 18,
+  "valid": {
+    "top": true,
+    "bottom": true,
+    "side_L": true,
+    "side_R": true,
+    "fascia": true,
+    "io_insert": true,
+    "endcap_L": true,
+    "led_0": true,
+    "led_1": true,
+    "led_2": true,
+    "led_3": true,
+    "power": true,
+    "power_mark": true,
+    "endcap_R": true,
+    "rear_PROXY": true,
+    "caddy_0": true,
+    "payload_PROXY_0": true
+  },
+  "solid_counts": {
+    "top": 1,
+    "bottom": 1,
+    "side_L": 1,
+    "side_R": 1,
+    "fascia": 1,
+    "io_insert": 1,
+    "endcap_L": 1,
+    "led_0": 1,
+    "led_1": 1,
+    "led_2": 1,
+    "led_3": 1,
+    "power": 1,
+    "power_mark": 1,
+    "endcap_R": 1,
+    "rear_PROXY": 1,
+    "caddy_0": 1,
+    "payload_PROXY_0": 1
+  },
+  "nominal_overlaps_mm3": {},
+  "fascia_pull_samples_mm": {
+    "0": {},
+    "1": {},
+    "5": {},
+    "15": {},
+    "30": {},
+    "60": {}
+  }
+}

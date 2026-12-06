@@ -1,0 +1,53 @@
+{
+  "archive": "ACS_S01_F01.zip",
+  "bytes": 4382977,
+  "sha256": "e707ee7a1e631c4fad002625e50011907b9a85cb26760157898fe9c83d06494b",
+  "file_count": 94,
+  "segments": [
+    {
+      "name": "ACS_S01_F01.zip.part00",
+      "bytes": 500000,
+      "git_sha": "438aefd5d23a32423ffff6e31cbade8b4a13fc00"
+    },
+    {
+      "name": "ACS_S01_F01.zip.part01",
+      "bytes": 500000,
+      "git_sha": "10906fd31849702168c185b8df55dd13d1a7d08e"
+    },
+    {
+      "name": "ACS_S01_F01.zip.part02",
+      "bytes": 500000,
+      "git_sha": "bfdb125707e0d41892b18581ac6bfb132494261c"
+    },
+    {
+      "name": "ACS_S01_F01.zip.part03",
+      "bytes": 500000,
+      "git_sha": "5b57d32654514183cec8c09b67aafb6d0c828c0f"
+    },
+    {
+      "name": "ACS_S01_F01.zip.part04",
+      "bytes": 500000,
+      "git_sha": "9fa28e357356e9854d30262c0fabb09ce4ed10b8"
+    },
+    {
+      "name": "ACS_S01_F01.zip.part05",
+      "bytes": 500000,
+      "git_sha": "76da22fb3d15aa36979e1fd8b468263aba17b4f7"
+    },
+    {
+      "name": "ACS_S01_F01.zip.part06",
+      "bytes": 500000,
+      "git_sha": "1b1a923949f8a7ffc95b2acc7eb3b3e9140d40ca"
+    },
+    {
+      "name": "ACS_S01_F01.zip.part07",
+      "bytes": 500000,
+      "git_sha": "0c9e17c24297ca1b673838580bc29d0f04cc228b"
+    },
+    {
+      "name": "ACS_S01_F01.zip.part08",
+      "bytes": 382977,
+      "git_sha": "ff9b443c87b7363769a45573f70b0484c8592038"
+    }
+  ]
+}

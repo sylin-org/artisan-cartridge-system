@@ -34,3 +34,10 @@ Development candidate S01; no dimensional freeze or physical qualification. Hist
 - [ ] Publish qualified mechanical spec, printable gauges, parametric source, contributor caddy kit and explicit licensing.
 - [ ] Complete reference archive/provenance import and reconcile reference directories.
 - [ ] Optional ACS Signal, shared power, network and accelerator accessories independently qualified after mechanical baseline.
+
+## S01-F01 form pilot
+- [x] Model H1/H2 square roof, projecting floor, sloping structural side plates and independent cassette/endcaps; record nominal fit and sampled forward fascia extraction.
+- [x] Preserve exact CAD source, STEP/STL, checks, all seven original renders and creator-provided v1.1 front references.
+- [ ] Reconcile provisional 228 mm outer width with final footprint and rail datums; integrate structural joint, registration, docking and decorative slides.
+- [ ] Engineer endcap cavities, captive cassette release, recessed connector hardware and accessible side controls; refine edge radii and front silhouette.
+- [ ] Verify actual donor fit and independent rear caddy rails, retention and airflow. No structural or physical qualification yet.

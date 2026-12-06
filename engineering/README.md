@@ -24,3 +24,5 @@ The full CAD archive and reference images are not yet imported; recorded checks 
 - [Structural panel joinery](structural-joinery/README.md): proposed architecture and validation plan; no new CAD or test results yet.
 
 - [Architecture reassessment and S01 candidate](reassessment/README.md): current development direction, reuse assessment and gates. Historical roadmap and bible preserved. No new CAD checks.
+
+- [S01-F01 lozenge front](s01-f01/README.md): first H1/H2 CAD study of the new asymmetric structural shell and three-piece front. Nominal fit only; not a qualified joint, caddy or latch system. [Original archive](s01-f01/artifacts/README.md).

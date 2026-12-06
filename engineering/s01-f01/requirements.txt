@@ -1,0 +1,4 @@
+cadquery
+shapely
+vtk
+numpy
