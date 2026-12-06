@@ -17,3 +17,6 @@ The projected cavity is not rectangular: fan frame, thickness, inlet clearance, 
 
 ## Validation
 See [fan survey and initial packaging hypothesis](../../research/hardware/fascia-cooling/README.md). Model exact fan envelopes, screwless carriers, keep-outs, full cassette removal and independent rear caddy motion. Test installed flow/pressure, heat, acoustics, fan failure, cable/guard access and stacked single/dual-caddy operation. No new CAD or physical thermal tests performed.
+
+## Optional power source
+[ADR 0030](0030-usb-powered-fascia-accessories.md) investigates donor USB-powered 5 V fans and managed hub/controller variants. No blanket passive splitter or USB power compatibility claim.

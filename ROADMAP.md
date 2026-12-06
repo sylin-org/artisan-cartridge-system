@@ -46,3 +46,4 @@ Development candidate S01; no dimensional freeze or physical qualification. Hist
 - [x] Survey standard 25/30/40/60 mm fans and identify first H1 packaging hypothesis against S01-F01 source.
 - [ ] Model screwless 3010 carrier, recessed front intake, guarded duct/plenum and rear exhaust; preserve F0, cassette service and structural joinery.
 - [ ] Compare single/dual H1 fans, H2 larger or per-level intakes, passive fascia and OEM cooling; check actual fit and pressure/thermal/acoustic behavior in stacked configurations.
+- [ ] Prototype optional protected USB-powered fan harness and managed hub/controller variant; validate enumeration or source power policy, inrush, suspend and failure behavior (ADR 0030).
