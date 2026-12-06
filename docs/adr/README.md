@@ -36,3 +36,4 @@ Public specifications describe current design in present tense. ADRs record cont
 | [0030](0030-usb-powered-fascia-accessories.md) | Optional USB-powered fascia accessories | Proposed |
 | [0031](0031-modular-fascia-accessory-rails.md) | Screwless modular fascia accessory rails | Accepted design intent |
 | [0032](0032-fascia-endcap-rail-stops.md) | Fascia endcaps as accessory-rail stops | Accepted design intent |
+| [0033](0033-independent-fascia-and-endcap-finishes.md) | Independent fascia and endcap finishes | Accepted design intent |

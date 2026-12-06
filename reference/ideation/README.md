@@ -20,3 +20,6 @@ All four images were generated in ChatGPT for the ACS design exploration, and ar
 
 ## Front assembly v1.1
 [Exploded lozenge front and endcap reference record](FRONT_ASSEMBLY_V11.md). Original images pending binary import.
+
+## Asymmetric HitBit-inspired front
+A charcoal central cassette and left endcap with one vermilion right endcap is a reference colorway option. The recent generated concept image is not yet imported. It illustrates the color distribution, not normative geometry: the power button must remain on the lateral face rather than the front as pictured. See [ADR 0033](../../docs/adr/0033-independent-fascia-and-endcap-finishes.md).
