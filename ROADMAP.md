@@ -41,3 +41,8 @@ Development candidate S01; no dimensional freeze or physical qualification. Hist
 - [ ] Reconcile provisional 228 mm outer width with final footprint and rail datums; integrate structural joint, registration, docking and decorative slides.
 - [ ] Engineer endcap cavities, captive cassette release, recessed connector hardware and accessible side controls; refine edge radii and front silhouette.
 - [ ] Verify actual donor fit and independent rear caddy rails, retention and airflow. No structural or physical qualification yet.
+
+## Fascia intake and internal airflow (ADR 0029)
+- [x] Survey standard 25/30/40/60 mm fans and identify first H1 packaging hypothesis against S01-F01 source.
+- [ ] Model screwless 3010 carrier, recessed front intake, guarded duct/plenum and rear exhaust; preserve F0, cassette service and structural joinery.
+- [ ] Compare single/dual H1 fans, H2 larger or per-level intakes, passive fascia and OEM cooling; check actual fit and pressure/thermal/acoustic behavior in stacked configurations.
