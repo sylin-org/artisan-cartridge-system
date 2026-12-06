@@ -1,0 +1,13 @@
+# First Contact — RFQ draft (no purchase authorization)
+
+Please quote the listed individual STL or STEP part files in mm. Separate prices by line item and process; quote delivery to Pennsylvania, USA (exact address supplied by purchaser). Include shipping, tax/duties if applicable, production time and inspection/reprint policy. Do not substitute materials or automatically resize/heal functional profiles without discussing. Request only, not an order.
+
+## Lots
+1. Mechanical screening: A2 50 mm male and four female offsets, B/C side pair and overlays and ribbon. Request MJF PA12 (as printed or bead blasted, no smoothing) and FDM ASA alternatives. FDM PETG is a low-cost comparison, not a load qualification. Keep mating surfaces uncoated. Orientation, layer height and tolerances to be reported. Ask about measured guide opening, head width, straightness, flatness, shrink and dimensional repeatability. Both processes may require different fit allowance.
+2. Optional long witness: A2 220 mm male and female 0.35 mm; quote independently. No splitting without review. Ask for straightness measurements.
+3. Optional D/E fit specimens: H2 side, repeated caddy edge x2, E rail fixture, fan/USB proxy carriers and stop x2. No actual electronics needed. These parts do not have functional clamps or endcap latches; quote separately for exploratory fit only.
+4. Appearance sample: F_hollow_endcap_appearance; quote sanded/primed/painted SLA red, satin and gloss if available, and black or red finished PA12 alternative. Mask mating/inside faces and control openings; hide support marks on interior. Request process material data sheet and finish sample photo. Appearance only, not a heat-rated or load-bearing part. No final edge-radius refinement yet.
+5. Optional historical A 50 mm comparison (loose versions intentionally fail straight-pull capture). Not needed to qualify A2; do not use as structural hardware.
+
+## Inspection and testing before further orders
+Record actual dimensions, material, process, orientation, finish and lot. Start with 0.65 and move toward tighter fits without force; record insertion force (spring scale if available), binding and play. Use inert fixtures. Registration: seat with no visible gap at bearing lands, check bottoming, measure shift. Ribbon: slide at both mating planes; check transverse capture and release. Do not pull a real stack apart or hang loads on these coupons. Next develop root radii, axial locks and a controlled destructive test fixture; select safe load and cycle targets with an engineering review. No supplier quote is represented by this file.

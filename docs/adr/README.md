@@ -37,3 +37,4 @@ Public specifications describe current design in present tense. ADRs record cont
 | [0031](0031-modular-fascia-accessory-rails.md) | Screwless modular fascia accessory rails | Accepted design intent |
 | [0032](0032-fascia-endcap-rail-stops.md) | Fascia endcaps as accessory-rail stops | Accepted design intent |
 | [0033](0033-independent-fascia-and-endcap-finishes.md) | Independent fascia and endcap finishes | Accepted design intent |
+| [0034](0034-first-contact-rail-pilot.md) | First Contact rail pilot | Proposed |

@@ -60,3 +60,10 @@ Development candidate S01; no dimensional freeze or physical qualification. Hist
 - [x] Research industrial printing services, finishes, preliminary H1 budgets and quote strategy ([research](research/manufacturing/printing-services/README.md)).
 - [ ] Generate a process-specific quote/coupon pack with rail clearance variants, straightness witness and cosmetic sample; compare delivered quotes before purchase.
 - [ ] Qualify coupon fit and finish, then quote complete revised inert H1 assembly.
+
+## S02-A — First Contact coupon pilot
+- [x] Generate six coupon families, original/A2 clearance comparison and full-length witness; preserve CAD, checks and RFQ.
+- [x] Record nominal registration, bare/decorated ribbon and repeated caddy-edge probes, isolated fascia fit and hollowed endcap.
+- [ ] Resolve A2 root radii, lead-ins, compound escape and axial retention; review 12 mm wall and provisional width without changing approved footprint.
+- [ ] Add functional fascia clamps and positively retained hubcap stops; integrate full H1/H2 caddy and fascia fit.
+- [ ] Obtain comparable supplier quotes, select inert test lot, measure physical fit and finish; no orders yet.

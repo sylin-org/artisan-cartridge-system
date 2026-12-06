@@ -1,0 +1,41 @@
+{
+  "E": {
+    "fit_overlaps": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "fan_standalone_loading_samples": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "USB_standalone_loading_samples": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "fan_pull_off_2mm_overlap": 69.36596905,
+    "USB_pull_off_2mm_overlap": 40.80351121,
+    "left_stop_escape_probe_overlap": 142.00842689,
+    "right_stop_escape_probe_overlap": 142.00842689,
+    "clamps_endcap_latches_not_implemented": true
+  },
+  "F": {
+    "original_volume_mm3": 23706.203994286923,
+    "hollow_volume_mm3": 7189.676403918649,
+    "removed_fraction": 0.6967175172519681,
+    "added_volume_mm3": 0.0,
+    "exterior_bbox_mm": [
+      22.75142996280273,
+      45.165000200011995,
+      37.70000020001295
+    ],
+    "not_qualified_for_assembly": true
+  },
+  "valid_parts": 7
+}

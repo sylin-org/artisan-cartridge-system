@@ -26,3 +26,5 @@ The full CAD archive and reference images are not yet imported; recorded checks 
 - [Architecture reassessment and S01 candidate](reassessment/README.md): current development direction, reuse assessment and gates. Historical roadmap and bible preserved. No new CAD checks.
 
 - [S01-F01 lozenge front](s01-f01/README.md): first H1/H2 CAD study of the new asymmetric structural shell and three-piece front. Nominal fit only; not a qualified joint, caddy or latch system. [Original archive](s01-f01/artifacts/README.md).
+
+- [S02-A First Contact](s02-first-contact/README.md): six isolated coupon/appearance families, deeper A2 corner, bare/decorated ribbon and repeated caddy edge. [Exact archive](s02-first-contact/artifacts/README.md). No physical qualification.

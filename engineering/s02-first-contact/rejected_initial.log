@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/mnt/data/ACS_S02/build.py", line 28, in <module>
+    f=save(f'A_female_{d}_c{int(c*100):02}',corner_female(c,d))
+  File "/mnt/data/ACS_S02/build.py", line 16, in save
+    s=s.clean(); assert s.isValid() and len(s.Solids())==1,n
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: A_female_50_c50

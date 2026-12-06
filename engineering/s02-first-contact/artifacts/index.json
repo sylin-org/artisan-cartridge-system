@@ -1,0 +1,38 @@
+{
+  "archive": "ACS_S02_First_Contact.zip",
+  "size": 1066773,
+  "sha256": "30e72976ff79c7dcde8a8be540c2fd6858b1d694f89abdc9e7100aa26ef879c3",
+  "file_count": 113,
+  "segments": [
+    {
+      "name": "ACS_S02_First_Contact.zip.part00",
+      "bytes": 250000,
+      "git_sha": "04f15de754fb6fbe2edb30ebd1c3152e8c074046",
+      "sha256": "aed35e712e00ca315ff9d81077752e5c9dcf474247149ac07a61a14717e0abeb"
+    },
+    {
+      "name": "ACS_S02_First_Contact.zip.part01",
+      "bytes": 250000,
+      "git_sha": "e120ad60a6433a8af68d10615e09c3f90dd23756",
+      "sha256": "e6373c3c7f11dcf90697bb24cb908845dec33c30c36e4ca54aef3428a5d27a5d"
+    },
+    {
+      "name": "ACS_S02_First_Contact.zip.part02",
+      "bytes": 250000,
+      "git_sha": "8b0eb8e67cba552c9b713eba689e03084565c4ad",
+      "sha256": "faccc8e6a20810990d3965554ae8a8fb69b80c7aa9d38fcc5481aa130c2aa4ce"
+    },
+    {
+      "name": "ACS_S02_First_Contact.zip.part03",
+      "bytes": 250000,
+      "git_sha": "529cebd0151eb6d9cea86c9a9649fe61dd8b56e3",
+      "sha256": "9b673c1ba3a0f527debb86223431748733d9eac2b0197d57d91b2d179d70d9fc"
+    },
+    {
+      "name": "ACS_S02_First_Contact.zip.part04",
+      "bytes": 66773,
+      "git_sha": "6f84e44f582b22abdbf0715fec1d01e2a71d9343",
+      "sha256": "6dd115bb05ac32c94d8bb6a30254a10389c3d80bce55562128aff024571fca6b"
+    }
+  ]
+}
